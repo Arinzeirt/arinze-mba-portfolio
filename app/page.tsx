@@ -57,7 +57,7 @@ export default function Home() {
         </div>
         <aside className="profile-card">
           <img className="portrait-image" src="/arinze-mba-portrait.jpg" alt="Portrait of Arinze Mba" />
-          <div className="profile-card-bottom"><strong>ARINZE MBA</strong><span>RESEARCHER · ENTERPRISE SECURITY ARCHITECT</span><span>FOUNDER, ENET TECHNOLOGIES &amp; ELYSIUM RESEARCH GROUP</span></div>
+          <div className="profile-card-bottom"><strong>ARINZE MBA</strong><span>RESEARCHER · ENTERPRISE SECURITY ARCHITECT</span><span>FOUNDER, ENET TECHNOLOGIES</span><span>FOUNDER, ELYSIUM RESEARCH GROUP</span></div>
         </aside>
       </section>
 
