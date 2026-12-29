@@ -67,7 +67,7 @@ export default function Home() {
       </section>
 
       <section className="profile section" id="profile">
-        <div className="profile-aside"><div className="section-kicker">01 / THE PERSON BEHIND THE WORK</div><img className="profile-about-image" src="/arinze-about-portrait.jpg" alt="Arinze Mba in traditional attire" /></div>
+        <div className="profile-aside"><div className="section-kicker">01 / THE PERSON BEHIND THE WORK</div><img className="profile-about-image" src="/arinze-about-portrait.png" alt="Arinze Mba in traditional attire" /></div>
         <div className="profile-copy">
           <p className="statement">I am interested in what becomes possible when <em>technology, clear thinking and human purpose</em> meet.</p>
           <div className="profile-columns">
