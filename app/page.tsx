@@ -121,7 +121,7 @@ export default function Home() {
 
       <section className="contact section" id="contact">
         <div className="section-kicker">09 / CONTACT</div>
-        <div className="contact-inner"><h2>Let's start<br /><em>a conversation.</em></h2><a className="contact-email" href="mailto:arinze@enetinnovative.com">arinze@enetinnovative.com ↗</a></div>
+        <div className="contact-inner"><h2>Let&apos;s start<br /><em>a conversation.</em></h2><a className="contact-email" href="mailto:arinze@enetinnovative.com">arinze@enetinnovative.com ↗</a></div>
       </section>
 
       <footer className="site-footer"><a className="wordmark" href="#top">AM<span>.</span></a><p>© {new Date().getFullYear()} Arinze Mba · A work in progress, by design.</p><div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="mailto:arinze@enetinnovative.com">EMAIL ↗</a></div></footer>
