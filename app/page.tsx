@@ -4,6 +4,8 @@ const navigation = [
   ["Work", "#work"],
   ["Research", "#research"],
   ["Speaking", "#speaking"],
+  ["Becoming", "#becoming"],
+  ["Clarity", "#clarity"],
   ["Contact", "#contact"]
 ];
 
@@ -196,8 +198,70 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="becoming section" id="becoming">
+        <div className="section-kicker">06 / THE INNER JOURNEY</div>
+        <div className="becoming-content">
+          <p className="eyebrow">BEYOND THE PROFESSIONAL TITLE</p>
+          <h2>The work within<br /><em>shapes the work we do.</em></h2>
+          <p>
+            My journey is also one of reflection, spirituality and becoming.
+            I am interested in the questions that shape how we see ourselves,
+            understand the world and choose what to create. This is a personal
+            space for sharing that journey honestly — without presenting one
+            person&apos;s path as a formula for everyone.
+          </p>
+          <p>
+            I believe growth asks us to bring curiosity, discipline and
+            self-awareness to both our inner lives and our work in the world.
+          </p>
+        </div>
+      </section>
+
+      <section className="alchemy section" id="alchemy">
+        <div className="section-kicker">07 / A WAY OF SEEING</div>
+        <div className="alchemy-content">
+          <p className="eyebrow">ALCHEMY · FIRST PRINCIPLES · SCIENCE</p>
+          <h2>From the symbolic<br />to the <em>scientific.</em></h2>
+          <p>
+            I am drawn to alchemy as a historical and philosophical language
+            for transformation: the impulse to observe, question, experiment
+            and turn raw possibility into something more refined. My interest
+            is in exploring how that spirit of inquiry can sit in conversation
+            with modern science, engineering and technology.
+          </p>
+          <p>
+            This is not a claim that alchemy and modern science are the same.
+            It is an invitation to explore the history of ideas, the evolution
+            of knowledge and the enduring value of curiosity, evidence and
+            disciplined experimentation.
+          </p>
+        </div>
+      </section>
+
+      <section className="clarity section" id="clarity">
+        <div className="section-kicker">08 / CLARITY CONSULTING</div>
+        <div className="clarity-content">
+          <p className="eyebrow">THINK CLEARLY · FIND DIRECTION · MOVE INTENTIONALLY</p>
+          <h2>Sometimes the next step<br /><em>begins with a conversation.</em></h2>
+          <p>
+            A focused one-to-one clarity session for people navigating ideas,
+            career decisions, technology ambitions or a season of personal
+            transition. A space to organise your thinking, examine possibilities
+            and leave with clearer next steps.
+          </p>
+          <p className="clarity-note">
+            These sessions are reflective and practical. They are not therapy,
+            clinical care or a substitute for professional financial, legal
+            or medical advice.
+          </p>
+          <a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Clarity%20Consulting%20Session">
+            Enquire about a clarity session <span>↗</span>
+          </a>
+        </div>
+      </section>
+
       <section className="contact section" id="contact">
-        <div className="section-kicker">06 / START A CONVERSATION</div>
+        <div className="section-kicker">09 / START A CONVERSATION</div>
         <div className="contact-content">
           <p className="eyebrow">HAVE A PROJECT, IDEA OR INVITATION?</p>
           <h2>Let&apos;s build what<br /><em>comes next.</em></h2>
