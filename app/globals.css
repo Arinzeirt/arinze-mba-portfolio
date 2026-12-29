@@ -112,3 +112,114 @@ h1 em, h2 em { color:var(--cyan); font-style:normal; }
   .site-footer { flex-wrap:wrap; }
   .site-footer p { order:3; width:100%; }
 }
+
+
+/* Personal identity art direction — distinct from Enet Technologies */
+:root {
+  --navy: #08090c;
+  --navy-2: #101116;
+  --blue: #a78bfa;
+  --cyan: #c4b5fd;
+  --white: #f4f1eb;
+  --muted: #aaa7b2;
+  --line: rgba(244,241,235,.14);
+  --ink: #f4f1eb;
+}
+body { background:#08090c; color:#f4f1eb; }
+.site-header {
+  background:rgba(8,9,12,.88);
+  backdrop-filter:blur(18px);
+  border-bottom:1px solid rgba(244,241,235,.10);
+}
+.wordmark span, h2 span { color:#b69cff; }
+.site-header nav { color:#c4c0ca; }
+.site-header nav a:hover, .site-footer a:hover { color:#c4b5fd; }
+.header-cta { border-color:rgba(196,181,253,.42); }
+.header-cta span, .button span, .text-link span { color:#c4b5fd; }
+.hero {
+  min-height:820px;
+  background:
+    radial-gradient(ellipse at 78% 40%, rgba(139,92,246,.13), transparent 34%),
+    linear-gradient(120deg,#08090c 0%,#0c0d12 62%,#14111c 100%);
+}
+.hero-grid {
+  opacity:.07;
+  background-image:linear-gradient(rgba(255,255,255,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.12) 1px,transparent 1px);
+}
+.eyebrow, .section-kicker { color:#c4b5fd; }
+.status-dot { background:#c4b5fd; box-shadow:0 0 14px rgba(196,181,253,.65); }
+.hero h1 { font-weight:700; letter-spacing:-5.5px; }
+.hero h1 em, h2 em { color:#c4b5fd; }
+.hero-copy { color:#b4b0bc; }
+.button-primary { background:#a78bfa; color:#111018; }
+.button-primary:hover { background:#c4b5fd; }
+.text-link { border-color:rgba(244,241,235,.35); }
+.portrait-placeholder {
+  border:1px solid rgba(196,181,253,.35);
+  background:linear-gradient(145deg,rgba(167,139,250,.14),rgba(255,255,255,.015));
+}
+.portrait-placeholder span { color:rgba(244,241,235,.23); }
+.portrait-placeholder small, .aside-caption { color:#898592; }
+.hero-footer { color:#777480; }
+.section { padding-top:132px; padding-bottom:132px; }
+.intro {
+  background:#111116;
+  color:#f4f1eb;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.intro .section-kicker, .work .section-kicker { color:#c4b5fd; }
+.lead { color:#f4f1eb; }
+.lead span { color:#c4b5fd; }
+.intro-columns p { color:#aaa7b2; }
+.expertise { background:#08090c; }
+.section-heading h2, .research h2, .speaking h2, .contact h2 { color:#f4f1eb; }
+.section-heading > p, .research-content > p, .speaking-content > p { color:#aaa7b2; }
+.expertise-item h3 { color:#f4f1eb; }
+.item-number, .item-arrow { color:#c4b5fd; }
+.expertise-item p { color:#aaa7b2; }
+.work {
+  background:#111116;
+  color:#f4f1eb;
+  border-top:1px solid var(--line);
+  border-bottom:1px solid var(--line);
+}
+.work .section-heading > p { color:#aaa7b2; }
+.project-card {
+  background:#18181f;
+  color:#f4f1eb;
+  border:1px solid rgba(244,241,235,.12);
+  transition:transform .25s ease,border-color .25s ease;
+}
+.project-card:hover { transform:translateY(-5px); border-color:rgba(196,181,253,.5); }
+.project-top { color:#c4b5fd; }
+.project-top span:last-child, .project-card p, .project-bottom { color:#aaa7b2; }
+.project-bottom span:last-child { color:#c4b5fd; }
+.research { background:#08090c; }
+.research-note {
+  background:#14131a;
+  border-left-color:#c4b5fd;
+  border-top:1px solid rgba(196,181,253,.15);
+  border-right:1px solid rgba(196,181,253,.15);
+  border-bottom:1px solid rgba(196,181,253,.15);
+}
+.research-note span { color:#c4b5fd; }
+.research-note small { color:#aaa7b2; }
+.speaking { background:#111116; }
+.contact {
+  background:#e9e5df;
+  color:#111116;
+}
+.contact .section-kicker, .contact .eyebrow { color:#6650a8; }
+.contact-content h2 { color:#111116; }
+.contact-content h2 em { color:#6650a8; }
+.contact-email { border-color:#aaa3b6; color:#111116; }
+.contact-email span { color:#6650a8; }
+.site-footer { background:#08090c; color:#898592; }
+@media (max-width:900px) {
+  .section { padding-top:100px; padding-bottom:100px; }
+}
+@media (max-width:620px) {
+  .hero h1 { letter-spacing:-3.5px; }
+  .section { padding-top:78px; padding-bottom:78px; }
+}
