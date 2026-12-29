@@ -43,10 +43,9 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-orbit" />
         <div className="hero-main">
-          <p className="eyebrow"><span className="status-dot" /> TECHNOLOGY · SECURITY · IDEAS · BECOMING</p>
           <p className="hero-name">ARINZE MBA <span> / PERSONAL PROFILE</span></p>
           <h1>Building with curiosity.<br /><em>Thinking beyond today.</em></h1>
-          <p className="hero-copy">Technology entrepreneur, enterprise security architect and curious student of the world. I work across cybersecurity, post-quantum readiness and digital innovation — while exploring the ideas, questions and inner work that shape who we become.</p>
+          <p className="hero-copy">A technology entrepreneur, enterprise security architect and curious student of the world — exploring technology, security, and the deeper questions that shape innovation, people and purpose.</p>
           <div className="hero-actions">
             <a className="button button-primary" href="#ventures">Explore what I&apos;m building <span>↘</span></a>
             <a className="text-link" href="#profile">Get to know me <span>↓</span></a>
@@ -57,7 +56,6 @@ export default function Home() {
           <div className="portrait-placeholder"><span>AM</span><small>PORTRAIT</small></div>
           <div className="profile-card-bottom"><span>FOUNDER, ENET TECHNOLOGIES</span><span>AFRICA · GLOBAL OUTLOOK</span></div>
         </aside>
-        <div className="hero-bottom"><span>AN OPEN NOTEBOOK ON TECHNOLOGY, PEOPLE & POSSIBILITY</span><a href="#snapshot">DISCOVER MORE ↓</a></div>
       </section>
 
       <section className="snapshot" id="snapshot">
