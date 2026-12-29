@@ -265,3 +265,12 @@ a{color:inherit;text-decoration:none}
 .engagement-topic{margin-top:auto}
 @media(max-width:1100px){.engagement-list{grid-template-columns:repeat(2,minmax(0,1fr))}.engagement-card,.engagement-card-featured,.engagement-card-offset,.engagement-card-third{min-height:320px}}
 @media(max-width:620px){.engagement-list{grid-template-columns:1fr}.engagement-card,.engagement-card-featured,.engagement-card-offset,.engagement-card-third{min-height:0}.engagement-topic{margin-top:10px}}
+
+
+/* Speaking section uses the full content width; the section label sits above it. */
+.press{grid-template-columns:minmax(0,1fr);gap:28px}
+.press-inner{width:100%;max-width:none}
+.press-heading{grid-template-columns:minmax(0,1fr) minmax(260px,.65fr);width:100%}
+.engagement-list{width:100%;grid-template-columns:repeat(3,minmax(0,1fr))}
+.engagement-card,.engagement-card-featured,.engagement-card-offset,.engagement-card-third{width:100%;min-width:0}
+@media(max-width:900px){.press{grid-template-columns:1fr}.press-heading{grid-template-columns:1fr}}
