@@ -101,7 +101,7 @@ export default function Home() {
 
       <section className="impact section" id="impact">
         <div className="section-kicker">06 / THE BIGGER PURPOSE</div>
-        <div><p className="eyebrow">FOR THE NEXT GENERATION</p><h2>Make room for the<br /><em>next curious mind.</em></h2><p>I want more young people — especially across Africa — to see science and technology as fields they can question, shape and lead. Through mentorship, speaking, learning communities and practical projects, my goal is to encourage the next generation of builders and thoughtful problem-solvers.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Youth%20and%20technology%20engagement">Invite me to engage</a></div>
+        <div><p className="eyebrow">FOR THE NEXT GENERATION</p><h2>Make room for the<br /><em>next curious mind.</em></h2><p>I want more young people — especially across Africa — to see science and technology as fields they can question, shape and lead. Through mentorship, speaking, learning communities and practical projects, my goal is to encourage the next generation of builders and thoughtful problem-solvers.</p><div className="hero-actions"><a className="button button-primary" href="#clarity">Book a free clarity session</a><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Mentorship%20Programme%20Enquiry">Join my mentorship programme</a></div></div>
       </section>
 
       <section className="press section" id="press">
@@ -115,7 +115,7 @@ export default function Home() {
 
       <section className="clarity section" id="clarity">
         <div className="section-kicker">07 / CLARITY CONSULTING</div>
-        <div className="clarity-inner"><p className="eyebrow">PAUSE · THINK · FIND YOUR NEXT STEP</p><h2>Bring the question.<br /><em>Leave with direction.</em></h2><p>A focused one-to-one conversation for people working through career choices, technology ambitions, ideas, leadership questions or a season of transition. The aim is to help you organise your thinking, examine possibilities and identify practical next steps.</p><p className="clarity-note">These sessions are reflective and practical. They are not therapy or clinical care, and do not replace professional legal, medical or financial advice.</p><a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Clarity%20Consulting%20Session">Enquire about a session</a><small className="booking-note">Booking arrangements and session details will be confirmed by email.</small></div>
+        <div className="clarity-inner"><p className="eyebrow">PAUSE · THINK · FIND YOUR NEXT STEP</p><h2>Bring the question.<br /><em>Leave with direction.</em></h2><p>A focused one-to-one conversation for people working through career choices, technology ambitions, ideas, leadership questions or a season of transition. The aim is to help you organise your thinking, examine possibilities and identify practical next steps.</p><p className="clarity-note">These sessions are reflective and practical. They are not therapy or clinical care, and do not replace professional legal, medical or financial advice.</p><a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Free%20Clarity%20Session">Book a free clarity session</a><small className="booking-note">Booking arrangements and session details will be confirmed by email.</small></div>
       </section>
 
       <section className="contact section" id="contact">
