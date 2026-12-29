@@ -7,7 +7,7 @@ const navigation = [
 ];
 
 const facts = [
-  ["ROLE", "Enterprise Security Architect"],
+  ["ROLE", "Researcher & Enterprise Security Architect"],
   ["BUILDING", "Enet Technologies"],
   ["FRONTIER", "Post-Quantum Readiness"],
   ["PURPOSE", "Inspiring the next generation"]
@@ -38,7 +38,7 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="wordmark" href="#top" aria-label="Arinze Mba home">Arinze Mba</a>
+        <span className="header-spacer" aria-hidden="true" />
         <nav aria-label="Main navigation">{navigation.map(([label, href]) => <a key={label} href={href}>{label}</a>)}</nav>
         <a className="header-cta" href="#clarity">Start a conversation</a>
       </header>
@@ -57,7 +57,7 @@ export default function Home() {
         </div>
         <aside className="profile-card">
           <img className="portrait-image" src="/arinze-mba-portrait.jpg" alt="Portrait of Arinze Mba" />
-          <div className="profile-card-bottom"><span>FOUNDER, ENET TECHNOLOGIES</span><span>AFRICA · GLOBAL OUTLOOK</span></div>
+          <div className="profile-card-bottom"><strong>ARINZE MBA</strong><span>RESEARCHER · ENTERPRISE SECURITY ARCHITECT</span><span>FOUNDER, ENET TECHNOLOGIES</span><span>FOUNDER, ELYSIUM RESEARCH GROUP</span></div>
         </aside>
       </section>
 
