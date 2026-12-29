@@ -140,6 +140,10 @@ export default function Home() {
         <div className="recognition-inner">
           <div className="recognition-heading"><p className="eyebrow">MILESTONES · DISTINCTIONS · CONTRIBUTIONS</p><h2>Awards &amp; <em>recognition.</em></h2><p>A selection of awards and professional recognition received through service, leadership and contribution to the technology community.</p></div>
           <div className="recognition-grid recognition-gallery">
+            <article className="recognition-card recognition-reserved-card">
+              <span className="recognition-type">01 / AWARD</span>
+              <p>Additional recognition</p>
+            </article>
             <article className="recognition-card recognition-award-card">
               <div className="recognition-award-image-wrap">
                 <img src="/rise-nigeria-distinguished-speaker-award.png" alt="Distinguished Speaker/Panelist award presented to Arinze Mba at the RISE Nigeria Event, Abuja, December 2026" />
@@ -149,6 +153,10 @@ export default function Home() {
                 <h3>RISE Nigeria Event</h3>
                 <p>Presented by the Office of the National Security Adviser, Abuja · December 2026.</p>
               </div>
+            </article>
+            <article className="recognition-card recognition-reserved-card">
+              <span className="recognition-type">03 / AWARD</span>
+              <p>Additional recognition</p>
             </article>
           </div>
         </div>
