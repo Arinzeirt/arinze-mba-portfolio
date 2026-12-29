@@ -136,13 +136,20 @@ export default function Home() {
       </section>
 
       <section className="recognition section" id="recognition">
-        <div className="section-kicker">07 / AWARDS & RECOGNITION</div>
+        <div className="section-kicker">07 / AWARDS &amp; RECOGNITION</div>
         <div className="recognition-inner">
-          <div className="recognition-heading"><p className="eyebrow">MILESTONES · CREDENTIALS · CONTRIBUTIONS</p><h2>Awards &amp; <em>recognition.</em></h2><p>A record of professional certifications, distinctions and recognition earned through continued learning, service and contribution to the technology community.</p></div>
-          <div className="recognition-grid">
-            <article className="recognition-card"><span className="recognition-type">PROFESSIONAL CERTIFICATION</span><h3>ISC2 Certified in Cybersecurity (CC)</h3><p>Foundational professional certification demonstrating knowledge of core cybersecurity principles and practices.</p><span className="recognition-status">CERTIFIED</span></article>
-            <article className="recognition-card"><span className="recognition-type">AWARDS &amp; DISTINCTIONS</span><h3>Professional recognition</h3><p>A space for selected awards, honours and distinctions recognising professional work and contributions.</p><span className="recognition-status">RECOGNITION</span></article>
-            <article className="recognition-card"><span className="recognition-type">COMMUNITY &amp; SERVICE</span><h3>Research and industry contributions</h3><p>Selected appointments and contributions across cybersecurity, post-quantum readiness and technology communities.</p><span className="recognition-status">CONTRIBUTIONS</span></article>
+          <div className="recognition-heading"><p className="eyebrow">MILESTONES · DISTINCTIONS · CONTRIBUTIONS</p><h2>Awards &amp; <em>recognition.</em></h2><p>A selection of awards and professional recognition received through service, leadership and contribution to the technology community.</p></div>
+          <div className="recognition-grid recognition-gallery">
+            <article className="recognition-card recognition-award-card">
+              <div className="recognition-award-image-wrap">
+                <img src="/awards/rise-nigeria-distinguished-speaker-award.webp" alt="Distinguished Speaker/Panelist award presented to Arinze Mba at the RISE Nigeria Event, Abuja, December 2026" />
+              </div>
+              <div className="recognition-award-caption">
+                <span className="recognition-type">DISTINGUISHED SPEAKER / PANELIST</span>
+                <h3>RISE Nigeria Event</h3>
+                <p>Presented by the Office of the National Security Adviser, Abuja · December 2026.</p>
+              </div>
+            </article>
           </div>
         </div>
       </section>
