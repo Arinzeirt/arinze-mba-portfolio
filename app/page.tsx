@@ -128,7 +128,7 @@ export default function Home() {
             </article>
             <article className="engagement-card engagement-card-third">
               <div className="engagement-meta"><span>03 / RESEARCH &amp; INNOVATION</span><span>JURY MEMBER</span></div>
-              <h3>Quantum Reach Post-Quantum Research Symposium</h3>
+              <h3>Zutenium Quantum Research Symposium</h3>
               <p>Served as a jury member, reviewing research contributions focused on post-quantum cryptography and the future of secure systems.</p>
               <div className="engagement-topic"><span>ROLE</span><strong>Research Symposium Jury Member</strong></div>
             </article>
