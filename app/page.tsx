@@ -135,9 +135,16 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="clarity section" id="clarity">
-        <div className="section-kicker">07 / CLARITY CONSULTING</div>
-        <div className="clarity-inner"><p className="eyebrow">PAUSE · THINK · FIND YOUR NEXT STEP</p><h2>Bring the question.<br /><em>Leave with direction.</em></h2><p>A focused one-to-one conversation for people working through career choices, technology ambitions, ideas, leadership questions or a season of transition. The aim is to help you organise your thinking, examine possibilities and identify practical next steps.</p><p className="clarity-note">These sessions are reflective and practical. They are not therapy or clinical care, and do not replace professional legal, medical or financial advice.</p><a className="button button-primary" href="https://calendly.com/nally-arinze/30min" target="_blank" rel="noreferrer">Book a free clarity session</a><small className="booking-note">Choose an available time directly on Calendly.</small></div>
+      <section className="recognition section" id="recognition">
+        <div className="section-kicker">07 / AWARDS & RECOGNITION</div>
+        <div className="recognition-inner">
+          <div className="recognition-heading"><p className="eyebrow">MILESTONES · CREDENTIALS · CONTRIBUTIONS</p><h2>Awards &amp; <em>recognition.</em></h2><p>A record of professional certifications, distinctions and recognition earned through continued learning, service and contribution to the technology community.</p></div>
+          <div className="recognition-grid">
+            <article className="recognition-card"><span className="recognition-type">PROFESSIONAL CERTIFICATION</span><h3>ISC2 Certified in Cybersecurity (CC)</h3><p>Foundational professional certification demonstrating knowledge of core cybersecurity principles and practices.</p><span className="recognition-status">CERTIFIED</span></article>
+            <article className="recognition-card"><span className="recognition-type">AWARDS &amp; DISTINCTIONS</span><h3>Professional recognition</h3><p>A space for selected awards, honours and distinctions recognising professional work and contributions.</p><span className="recognition-status">RECOGNITION</span></article>
+            <article className="recognition-card"><span className="recognition-type">COMMUNITY &amp; SERVICE</span><h3>Research and industry contributions</h3><p>Selected appointments and contributions across cybersecurity, post-quantum readiness and technology communities.</p><span className="recognition-status">CONTRIBUTIONS</span></article>
+          </div>
+        </div>
       </section>
 
       <section className="contact section" id="contact">
