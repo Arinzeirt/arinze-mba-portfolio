@@ -146,12 +146,7 @@ export default function Home() {
             </article>
             <article className="recognition-card recognition-award-card">
               <div className="recognition-award-image-wrap">
-                <img src="/rise-nigeria-distinguished-speaker-award.png" alt="Distinguished Speaker/Panelist award presented to Arinze Mba at the RISE Nigeria Event, Abuja, December 2026" />
-              </div>
-              <div className="recognition-award-caption">
-                <span className="recognition-type">DISTINGUISHED SPEAKER / PANELIST</span>
-                <h3>RISE Nigeria Event</h3>
-                <p>Presented by the Office of the National Security Adviser, Abuja · December 2026.</p>
+                <img src="/rise-nigeria-distinguished-speaker-award.png" alt="RISE Nigeria Distinguished Speaker/Panelist award presented to Arinze Mba by the Office of the National Security Adviser, Abuja, December 2026" />
               </div>
             </article>
             <article className="recognition-card recognition-reserved-card">
