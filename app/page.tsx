@@ -136,9 +136,8 @@ export default function Home() {
       </section>
 
       <section className="recognition section" id="recognition">
-        <div className="section-kicker">07 / AWARDS &amp; RECOGNITION</div>
         <div className="recognition-inner">
-          <div className="recognition-heading"><p className="eyebrow">MILESTONES · DISTINCTIONS · CONTRIBUTIONS</p><h2>Awards &amp; <em>recognition.</em></h2><p>A selection of awards and professional recognition received through service, leadership and contribution to the technology community.</p></div>
+          <div className="recognition-heading"><h2>Awards and recognitions</h2></div>
           <div className="recognition-grid recognition-gallery">
             <article className="recognition-card recognition-reserved-card">
               <span className="recognition-type">01 / AWARD</span>
