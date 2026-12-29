@@ -109,9 +109,31 @@ export default function Home() {
       <section className="press section" id="press">
         <div className="section-kicker">08 / SPEAKING & PUBLIC ENGAGEMENT</div>
         <div className="press-inner">
-          <h2>Ideas worth<br /><em>sharing.</em></h2>
-          <p>Available for selected speaking engagements, interviews, institutional conversations and knowledge-sharing sessions on cybersecurity, post-quantum readiness, emerging technology and the future of African innovation.</p>
-          <a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Speaking%20or%20Media%20Enquiry">Speaking & media enquiries</a>
+          <div className="press-heading">
+            <h2>Ideas worth<br /><em>sharing.</em></h2>
+            <p>Selected speaking, research and professional engagements at the intersection of cybersecurity, post-quantum readiness and emerging technology.</p>
+          </div>
+          <div className="engagement-list">
+            <article className="engagement-card engagement-card-featured">
+              <div className="engagement-meta"><span>01 / NATIONAL ENGAGEMENT</span><span>INVITED SPEAKER</span></div>
+              <h3>National Security Engagement</h3>
+              <p>Invited to contribute to a national-level conversation on the security implications of emerging quantum capabilities and the need to prepare critical information systems.</p>
+              <div className="engagement-topic"><span>TOPIC</span><strong>“Harvest Now, Decrypt Later”</strong></div>
+            </article>
+            <article className="engagement-card engagement-card-offset">
+              <div className="engagement-meta"><span>02 / BRITISH COMPUTER SOCIETY</span><span>INVITED SPEAKER</span></div>
+              <h3>Summer of PQC 2026</h3>
+              <p>Contributed to the webinar series exploring the practical enterprise implications of the post-quantum transition.</p>
+              <div className="engagement-topic"><span>TOPIC</span><strong>Enterprise Architecture &amp; Governance</strong></div>
+            </article>
+            <article className="engagement-card engagement-card-third">
+              <div className="engagement-meta"><span>03 / RESEARCH &amp; INNOVATION</span><span>JURY MEMBER</span></div>
+              <h3>Quantum Reach Post-Quantum Research Symposium</h3>
+              <p>Served as a jury member, reviewing research contributions focused on post-quantum cryptography and the future of secure systems.</p>
+              <div className="engagement-topic"><span>ROLE</span><strong>Research Symposium Jury Member</strong></div>
+            </article>
+          </div>
+          <a className="text-link press-contact" href="mailto:arinze@enetinnovative.com?subject=Speaking%20or%20Media%20Enquiry">Speaking &amp; media enquiries</a>
         </div>
       </section>
 
