@@ -1,6 +1,9 @@
 const navigation = [
-  ["Profile", "#profile"], ["Focus", "#focus"], ["Ventures", "#ventures"],
-  ["Ideas", "#ideas"], ["Beyond work", "#beyond"], ["Clarity sessions", "#clarity"]
+  ["About", "#profile"],
+  ["Expertise", "#focus"],
+  ["Projects", "#ventures"],
+  ["Press", "#ideas"],
+  ["Contact", "#contact"]
 ];
 
 const facts = [
@@ -35,7 +38,7 @@ export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="wordmark" href="#top" aria-label="Arinze Mba home">AM<span>.</span></a>
+        <a className="wordmark" href="#top" aria-label="Arinze Mba home">Arinze Mba</a>
         <nav aria-label="Main navigation">{navigation.map(([label, href]) => <a key={label} href={href}>{label}</a>)}</nav>
         <a className="header-cta" href="#clarity">Start a conversation <span>↗</span></a>
       </header>
@@ -43,12 +46,12 @@ export default function Home() {
       <section className="hero" id="top">
         <div className="hero-orbit" />
         <div className="hero-main">
-          <p className="hero-name">ARINZE MBA <span> / PERSONAL PROFILE</span></p>
-          <h1>Building with curiosity.<br /><em>Thinking beyond today.</em></h1>
-          <p className="hero-copy">A technology entrepreneur, enterprise security architect and curious student of the world — exploring technology, security, and the deeper questions that shape innovation, people and purpose.</p>
+          <p className="hero-name"><span className="hero-rule" /> TECHNOLOGY · SECURITY · INNOVATION</p>
+          <h1>Building with<br /><em>curiosity.</em><br />Thinking beyond<br /><em>today.</em></h1>
+          <p className="hero-copy">Technology entrepreneur and enterprise security architect exploring secure technology, post-quantum readiness and the ideas shaping our future.</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#ventures">Explore what I&apos;m building <span>↘</span></a>
-            <a className="text-link" href="#profile">Get to know me <span>↓</span></a>
+            <a className="button button-primary" href="#ventures">Explore projects <span>↘</span></a>
+            <a className="text-link" href="#profile">The vision <span>↓</span></a>
           </div>
           <div className="hero-social"><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="mailto:arinze@enetinnovative.com">EMAIL ↗</a></div>
         </div>
@@ -59,7 +62,7 @@ export default function Home() {
       </section>
 
       <section className="snapshot" id="snapshot">
-        <div className="snapshot-heading"><span className="section-kicker">AT A GLANCE</span><span className="snapshot-caption">THE QUICK READ</span></div>
+        <div className="snapshot-heading"><span className="section-kicker">AREAS OF WORK</span><span className="snapshot-caption">SELECTED FOCUS</span></div>
         <div className="fact-grid">{facts.map(([label, value]) => <div className="fact" key={label}><span>{label}</span><strong>{value}</strong></div>)}</div>
       </section>
 
