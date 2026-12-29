@@ -110,8 +110,7 @@ export default function Home() {
         <div className="section-kicker">08 / SPEAKING & PUBLIC ENGAGEMENT</div>
         <div className="press-inner">
           <div className="press-heading">
-            <h2>Ideas worth<br /><em>sharing.</em></h2>
-            <p>Selected speaking, research and professional engagements at the intersection of cybersecurity, post-quantum readiness and emerging technology.</p>
+            <h2>Ideas worth sharing.</h2>
           </div>
           <div className="engagement-list">
             <article className="engagement-card engagement-card-featured">
@@ -133,7 +132,6 @@ export default function Home() {
               <div className="engagement-topic"><span>ROLE</span><strong>Research Symposium Jury Member</strong></div>
             </article>
           </div>
-          <a className="text-link press-contact" href="mailto:arinze@enetinnovative.com?subject=Speaking%20or%20Media%20Enquiry">Speaking &amp; media enquiries</a>
         </div>
       </section>
 
