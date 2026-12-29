@@ -219,7 +219,14 @@ a{color:inherit;text-decoration:none}
 @media(max-width:620px){.impact-content{grid-template-columns:1fr;gap:28px}.impact-image{height:320px}.impact-copy .hero-actions{flex-direction:column;align-items:flex-start}}
 
 
-/* Bigger-purpose section: restore the original text-led layout. */
-.impact{display:grid;grid-template-columns:.35fr 1fr;gap:55px}
+
+/* Bigger-purpose section: original text-led composition, with open space on the left. */
+.impact{display:grid;grid-template-columns:minmax(220px,.35fr) minmax(0,1fr);gap:55px;align-items:start;background:#e8ddcc;color:#21180f}
+.impact>.section-kicker{margin:0}
 .impact>div:last-child{min-width:0}
+.impact .section-kicker,.impact .eyebrow{color:#815b31}
+.impact h2{color:#21180f}
+.impact h2 em{color:#956b37}
+.impact>div:last-child>p:not(.eyebrow){max-width:700px;font-size:14px;line-height:1.9;color:#665542;margin:28px 0}
+.impact .text-link{color:#513c26;border-color:#a58b6b}
 @media(max-width:900px){.impact{grid-template-columns:1fr;gap:30px}}
