@@ -1,279 +1,115 @@
 const navigation = [
-  ["About", "#about"],
-  ["Expertise", "#expertise"],
-  ["Work", "#work"],
-  ["Research", "#research"],
-  ["Speaking", "#speaking"],
-  ["Becoming", "#becoming"],
-  ["Clarity", "#clarity"],
-  ["Contact", "#contact"]
+  ["Profile", "#profile"], ["Focus", "#focus"], ["Ventures", "#ventures"],
+  ["Ideas", "#ideas"], ["Beyond work", "#beyond"], ["Clarity sessions", "#clarity"]
 ];
 
-const expertise = [
-  {
-    number: "01",
-    title: "Enterprise Security Architecture",
-    detail:
-      "Designing security capabilities that align technology, risk, operations and business priorities."
-  },
-  {
-    number: "02",
-    title: "Post-Quantum Cryptography",
-    detail:
-      "Exploring cryptographic discovery, migration planning and governance for long-term digital resilience."
-  },
-  {
-    number: "03",
-    title: "Cybersecurity Strategy",
-    detail:
-      "Translating complex security challenges into practical programmes, capabilities and measurable outcomes."
-  },
-  {
-    number: "04",
-    title: "Technology & Innovation",
-    detail:
-      "Building products, partnerships and initiatives that advance secure digital transformation."
-  }
+const facts = [
+  ["ROLE", "Enterprise Security Architect"],
+  ["BUILDING", "Enet Technologies"],
+  ["FRONTIER", "Post-Quantum Readiness"],
+  ["PURPOSE", "Inspiring the next generation"]
 ];
 
-const projects = [
-  {
-    tag: "ENTERPRISE SECURITY · POST-QUANTUM",
-    title: "Enterprise Quantum Migration Platform",
-    detail:
-      "A governance-first approach to helping organisations understand cryptographic exposure and coordinate post-quantum readiness.",
-    status: "Platform development and validation"
-  },
-  {
-    tag: "CYBERSECURITY · ENGINEERING",
-    title: "PQC Migration Engine",
-    detail:
-      "A technical initiative focused on discovering cryptographic usage and supporting structured migration planning.",
-    status: "Engineering project"
-  },
-  {
-    tag: "COMPANY · CYBERSECURITY",
-    title: "Enet Technologies",
-    detail:
-      "A technology company focused on cybersecurity, secure systems and digital innovation.",
-    status: "Founder"
-  },
-  {
-    tag: "COMMUNITY · CAPACITY BUILDING",
-    title: "Quantum Ready Africa",
-    detail:
-      "An initiative designed to grow awareness, dialogue and practical readiness for the quantum era across Africa.",
-    status: "Initiative"
-  }
+const focusAreas = [
+  ["01", "Enterprise security architecture", "Connecting security design, business priorities, technology and governance."],
+  ["02", "Post-quantum readiness", "Exploring cryptographic discovery, agility and the organisational journey towards quantum resilience."],
+  ["03", "Cybersecurity & digital trust", "Turning complex security challenges into practical capabilities and stronger digital systems."],
+  ["04", "Technology, science & ideas", "Following curiosity across engineering, philosophy, emerging science and the future of innovation."]
+];
+
+const ventures = [
+  ["ENTERPRISE PLATFORM", "Enterprise Quantum Migration Platform", "A governance-first approach to understanding cryptographic exposure and coordinating post-quantum readiness."],
+  ["SECURITY ENGINEERING", "PQC Migration Engine", "A technical initiative exploring cryptographic discovery and structured migration planning."],
+  ["COMPANY", "Enet Technologies", "The technology company I founded to build practical cybersecurity capabilities and secure digital solutions."],
+  ["COMMUNITY", "Quantum Ready Africa", "An initiative to expand awareness, dialogue and practical readiness for the quantum era across Africa."]
+];
+
+const hotTakes = [
+  ["01 / SECURITY", "You cannot migrate what you cannot see.", "Cryptographic transformation starts with visibility, not procurement."],
+  ["02 / TECHNOLOGY", "Innovation without responsibility creates tomorrow's risk.", "The systems we build should be useful, secure and accountable."],
+  ["03 / LEARNING", "Curiosity is a technical advantage.", "The best builders keep asking questions beyond the boundaries of their discipline."],
+  ["04 / PERSONAL", "Clarity is not always found by moving faster.", "Sometimes progress begins by stepping back, reflecting and choosing deliberately."]
 ];
 
 export default function Home() {
   return (
     <main>
       <header className="site-header">
-        <a className="wordmark" href="#" aria-label="Arinze Mba home">
-          AM<span>.</span>
-        </a>
-        <nav aria-label="Main navigation">
-          {navigation.map(([label, href]) => (
-            <a key={label} href={href}>{label}</a>
-          ))}
-        </nav>
-        <a className="header-cta" href="#contact">Let&apos;s connect <span>↗</span></a>
+        <a className="wordmark" href="#top" aria-label="Arinze Mba home">AM<span>.</span></a>
+        <nav aria-label="Main navigation">{navigation.map(([label, href]) => <a key={label} href={href}>{label}</a>)}</nav>
+        <a className="header-cta" href="#clarity">Start a conversation <span>↗</span></a>
       </header>
 
-      <section className="hero">
-        <div className="hero-grid" />
-        <div className="hero-content">
-          <p className="eyebrow"><span className="status-dot" /> TECHNOLOGY · SECURITY · INNOVATION</p>
-          <h1>Building a more<br /><em>secure digital</em> future.</h1>
-          <p className="hero-copy">
-            I&apos;m Arinze Mba — an enterprise security architect and technology
-            entrepreneur working at the intersection of cybersecurity,
-            cryptographic resilience and digital innovation.
-          </p>
+      <section className="hero" id="top">
+        <div className="hero-orbit" />
+        <div className="hero-main">
+          <p className="eyebrow"><span className="status-dot" /> TECHNOLOGY · SECURITY · IDEAS · BECOMING</p>
+          <p className="hero-name">ARINZE MBA <span> / PERSONAL PROFILE</span></p>
+          <h1>Building with curiosity.<br /><em>Thinking beyond today.</em></h1>
+          <p className="hero-copy">Technology entrepreneur, enterprise security architect and curious student of the world. I work across cybersecurity, post-quantum readiness and digital innovation — while exploring the ideas, questions and inner work that shape who we become.</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#work">Explore my work <span>↗</span></a>
-            <a className="text-link" href="#about">A little about me <span>↓</span></a>
+            <a className="button button-primary" href="#ventures">Explore what I&apos;m building <span>↘</span></a>
+            <a className="text-link" href="#profile">Get to know me <span>↓</span></a>
           </div>
+          <div className="hero-social"><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="mailto:arinze@enetinnovative.com">EMAIL ↗</a></div>
         </div>
-        <div className="hero-aside">
-          <div className="portrait-placeholder">
-            <span>AM</span>
-            <small>PORTRAIT TO BE ADDED</small>
-          </div>
-          <p className="aside-caption">FOUNDER · ENET TECHNOLOGIES<br />AFRICA</p>
-        </div>
-        <div className="hero-footer">
-          <span>INDEPENDENT THINKING. PRACTICAL IMPACT.</span>
-          <span>SCROLL TO EXPLORE ↓</span>
-        </div>
+        <aside className="profile-card">
+          <div className="portrait-placeholder"><span>AM</span><small>PORTRAIT</small></div>
+          <div className="profile-card-bottom"><span>FOUNDER, ENET TECHNOLOGIES</span><span>AFRICA · GLOBAL OUTLOOK</span></div>
+        </aside>
+        <div className="hero-bottom"><span>AN OPEN NOTEBOOK ON TECHNOLOGY, PEOPLE & POSSIBILITY</span><a href="#snapshot">DISCOVER MORE ↓</a></div>
       </section>
 
-      <section className="intro section" id="about">
-        <div className="section-kicker">01 / THE PERSON</div>
-        <div className="intro-body">
-          <p className="lead">
-            Technology is moving fast. The real work is making sure the
-            systems we build remain <span>secure, resilient and useful.</span>
-          </p>
-          <div className="intro-columns">
-            <p>
-              My work centres on enterprise security architecture, cybersecurity
-              strategy and the emerging challenge of preparing organisations for
-              a post-quantum world.
-            </p>
-            <p>
-              I am also the founder of Enet Technologies, where I focus on
-              building practical security capabilities and advancing conversations
-              about the future of secure digital infrastructure.
-            </p>
+      <section className="snapshot" id="snapshot">
+        <div className="snapshot-heading"><span className="section-kicker">AT A GLANCE</span><span className="snapshot-caption">THE QUICK READ</span></div>
+        <div className="fact-grid">{facts.map(([label, value]) => <div className="fact" key={label}><span>{label}</span><strong>{value}</strong></div>)}</div>
+      </section>
+
+      <section className="profile section" id="profile">
+        <div className="section-kicker">01 / THE PERSON BEHIND THE WORK</div>
+        <div className="profile-copy">
+          <p className="statement">I am interested in what becomes possible when <em>technology, clear thinking and human purpose</em> meet.</p>
+          <div className="profile-columns">
+            <p>I am an enterprise security architect and technology entrepreneur, and the founder of Enet Technologies. My professional work focuses on cybersecurity, secure systems, cryptographic resilience and the challenges organisations face as technology evolves.</p>
+            <p>Beyond the work itself, I am motivated by learning, building institutions and helping more young people see themselves as contributors to science, technology and Africa&apos;s future. This site brings those different parts of my journey into one place.</p>
           </div>
         </div>
       </section>
 
-      <section className="expertise section" id="expertise">
-        <div className="section-heading">
-          <div className="section-kicker">02 / WHAT I DO</div>
-          <h2>Areas of focus<span>.</span></h2>
-          <p>Connecting strategic thinking with the architecture and execution of secure technology.</p>
-        </div>
-        <div className="expertise-list">
-          {expertise.map((item) => (
-            <article className="expertise-item" key={item.number}>
-              <span className="item-number">{item.number}</span>
-              <h3>{item.title}</h3>
-              <p>{item.detail}</p>
-              <span className="item-arrow">↗</span>
-            </article>
-          ))}
+      <section className="focus section" id="focus">
+        <div className="section-heading"><div><div className="section-kicker">02 / PROFESSIONAL FOCUS</div><h2>Where I spend<br /><em>my attention.</em></h2></div><p>My work sits across architecture, security, emerging technology and the decisions that turn ideas into resilient systems.</p></div>
+        <div className="focus-list">{focusAreas.map(([number, title, detail]) => <article className="focus-item" key={number}><span>{number}</span><h3>{title}</h3><p>{detail}</p><b>↗</b></article>)}</div>
+      </section>
+
+      <section className="ventures section" id="ventures">
+        <div className="section-heading"><div><div className="section-kicker">03 / WHAT I&apos;M BUILDING</div><h2>Ideas taking<br /><em>practical form.</em></h2></div><p>A selection of ventures and initiatives connected to secure technology, enterprise readiness and knowledge-sharing.</p></div>
+        <div className="venture-grid">{ventures.map(([tag, title, detail], i) => <article className="venture-card" key={title}><div className="venture-meta"><span>{tag}</span><span>0{i+1}</span></div><h3>{title}</h3><p>{detail}</p><span className="venture-mark">↗</span></article>)}</div>
+      </section>
+
+      <section className="ideas section" id="ideas">
+        <div className="section-heading"><div><div className="section-kicker">04 / NOTES, POSITIONS & HOT TAKES</div><h2>A few things<br /><em>I keep coming back to.</em></h2></div><p>Short perspectives on security, innovation, learning and the choices shaping our future.</p></div>
+        <div className="takes-list">{hotTakes.map(([tag, title, detail]) => <article className="take" key={tag}><span>{tag}</span><div><h3>{title}</h3><p>{detail}</p></div><b>↗</b></article>)}</div>
+      </section>
+
+      <section className="beyond section" id="beyond">
+        <div className="section-kicker">05 / THE JOURNEY BEYOND TITLES</div>
+        <div className="beyond-grid">
+          <article className="journey-panel"><p className="eyebrow">SPIRITUALITY · REFLECTION · BECOMING</p><h2>The inner journey<br />is part of <em>the work.</em></h2><p>My story also includes spirituality, self-discovery, reflection and the ongoing process of becoming. I want this space to hold honest questions, lessons and personal reflections — shared as my own journey, not as a prescription for anyone else.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Conversation%20about%20the%20inner%20journey">Continue the conversation ↗</a></article>
+          <article className="alchemy-panel"><p className="eyebrow">ALCHEMY · FIRST PRINCIPLES · SCIENCE</p><h2>Curiosity is a bridge<br />between <em>worlds.</em></h2><p>I am fascinated by alchemy as a historical and philosophical pursuit of transformation, and by the human impulse to observe, question and experiment. I explore its relationship to the evolution of scientific thought without confusing historical alchemy with modern scientific method.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Alchemy%20and%20science">Explore this interest ↗</a></article>
         </div>
       </section>
 
-      <section className="work section" id="work">
-        <div className="section-heading">
-          <div className="section-kicker">03 / SELECTED WORK</div>
-          <h2>Ideas into <em>action.</em></h2>
-          <p>Projects and initiatives focused on strengthening digital trust and readiness.</p>
-        </div>
-        <div className="project-grid">
-          {projects.map((project, index) => (
-            <article className="project-card" key={project.title}>
-              <div className="project-top"><span>{project.tag}</span><span>0{index + 1}</span></div>
-              <h3>{project.title}</h3>
-              <p>{project.detail}</p>
-              <div className="project-bottom"><span>{project.status}</span><span>↗</span></div>
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="research section" id="research">
-        <div className="section-kicker">04 / THINKING & RESEARCH</div>
-        <div className="research-content">
-          <h2>Good security begins with <em>better questions.</em></h2>
-          <p>
-            I write and speak about cryptographic agility, post-quantum
-            readiness, enterprise governance and the choices shaping Africa&apos;s
-            digital future.
-          </p>
-          <div className="research-note">
-            <span>RESEARCH NOTE</span>
-            <strong>You cannot migrate what you cannot see.</strong>
-            <small>Cryptographic discovery as a foundation for enterprise readiness.</small>
-          </div>
-        </div>
-      </section>
-
-      <section className="speaking section" id="speaking">
-        <div className="section-kicker">05 / SPEAKING & ENGAGEMENT</div>
-        <div className="speaking-content">
-          <h2>Making complex ideas<br /><em>matter to people.</em></h2>
-          <p>
-            Available for selected conversations, conferences, executive
-            briefings and knowledge-sharing engagements on cybersecurity,
-            enterprise security architecture and post-quantum readiness.
-          </p>
-          <a className="text-link" href="#contact">Enquire about speaking <span>↗</span></a>
-        </div>
-      </section>
-
-      <section className="becoming section" id="becoming">
-        <div className="section-kicker">06 / THE INNER JOURNEY</div>
-        <div className="becoming-content">
-          <p className="eyebrow">BEYOND THE PROFESSIONAL TITLE</p>
-          <h2>The work within<br /><em>shapes the work we do.</em></h2>
-          <p>
-            My journey is also one of reflection, spirituality and becoming.
-            I am interested in the questions that shape how we see ourselves,
-            understand the world and choose what to create. This is a personal
-            space for sharing that journey honestly — without presenting one
-            person&apos;s path as a formula for everyone.
-          </p>
-          <p>
-            I believe growth asks us to bring curiosity, discipline and
-            self-awareness to both our inner lives and our work in the world.
-          </p>
-        </div>
-      </section>
-
-      <section className="alchemy section" id="alchemy">
-        <div className="section-kicker">07 / A WAY OF SEEING</div>
-        <div className="alchemy-content">
-          <p className="eyebrow">ALCHEMY · FIRST PRINCIPLES · SCIENCE</p>
-          <h2>From the symbolic<br />to the <em>scientific.</em></h2>
-          <p>
-            I am drawn to alchemy as a historical and philosophical language
-            for transformation: the impulse to observe, question, experiment
-            and turn raw possibility into something more refined. My interest
-            is in exploring how that spirit of inquiry can sit in conversation
-            with modern science, engineering and technology.
-          </p>
-          <p>
-            This is not a claim that alchemy and modern science are the same.
-            It is an invitation to explore the history of ideas, the evolution
-            of knowledge and the enduring value of curiosity, evidence and
-            disciplined experimentation.
-          </p>
-        </div>
+      <section className="impact section" id="impact">
+        <div className="section-kicker">06 / THE BIGGER PURPOSE</div>
+        <div><p className="eyebrow">FOR THE NEXT GENERATION</p><h2>Make room for the<br /><em>next curious mind.</em></h2><p>I want more young people — especially across Africa — to see science and technology as fields they can question, shape and lead. Through mentorship, speaking, learning communities and practical projects, my goal is to encourage the next generation of builders and thoughtful problem-solvers.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Youth%20and%20technology%20engagement">Invite me to engage ↗</a></div>
       </section>
 
       <section className="clarity section" id="clarity">
-        <div className="section-kicker">08 / CLARITY CONSULTING</div>
-        <div className="clarity-content">
-          <p className="eyebrow">THINK CLEARLY · FIND DIRECTION · MOVE INTENTIONALLY</p>
-          <h2>Sometimes the next step<br /><em>begins with a conversation.</em></h2>
-          <p>
-            A focused one-to-one clarity session for people navigating ideas,
-            career decisions, technology ambitions or a season of personal
-            transition. A space to organise your thinking, examine possibilities
-            and leave with clearer next steps.
-          </p>
-          <p className="clarity-note">
-            These sessions are reflective and practical. They are not therapy,
-            clinical care or a substitute for professional financial, legal
-            or medical advice.
-          </p>
-          <a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Clarity%20Consulting%20Session">
-            Enquire about a clarity session <span>↗</span>
-          </a>
-        </div>
+        <div className="section-kicker">07 / CLARITY CONSULTING</div>
+        <div className="clarity-inner"><p className="eyebrow">PAUSE · THINK · FIND YOUR NEXT STEP</p><h2>Bring the question.<br /><em>Leave with direction.</em></h2><p>A focused one-to-one conversation for people working through career choices, technology ambitions, ideas, leadership questions or a season of transition. The aim is to help you organise your thinking, examine possibilities and identify practical next steps.</p><p className="clarity-note">These sessions are reflective and practical. They are not therapy or clinical care, and do not replace professional legal, medical or financial advice.</p><a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Clarity%20Consulting%20Session">Enquire about a session <span>↗</span></a><small className="booking-note">Booking arrangements and session details will be confirmed by email.</small></div>
       </section>
 
-      <section className="contact section" id="contact">
-        <div className="section-kicker">09 / START A CONVERSATION</div>
-        <div className="contact-content">
-          <p className="eyebrow">HAVE A PROJECT, IDEA OR INVITATION?</p>
-          <h2>Let&apos;s build what<br /><em>comes next.</em></h2>
-          <a className="contact-email" href="mailto:arinze@enetinnovative.com">arinze@enetinnovative.com <span>↗</span></a>
-        </div>
-      </section>
-
-      <footer className="site-footer">
-        <a className="wordmark" href="#">AM<span>.</span></a>
-        <p>© {new Date().getFullYear()} Arinze Mba. All rights reserved.</p>
-        <div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GitHub ↗</a></div>
-      </footer>
+      <footer className="site-footer"><a className="wordmark" href="#top">AM<span>.</span></a><p>© {new Date().getFullYear()} Arinze Mba · A work in progress, by design.</p><div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="mailto:arinze@enetinnovative.com">EMAIL ↗</a></div></footer>
     </main>
   );
 }
