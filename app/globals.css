@@ -288,3 +288,9 @@ a{color:inherit;text-decoration:none}
 .press .press-heading h2 *,
 .press-heading h2,
 .press-heading h2 em{color:#D6B46A !important}
+
+
+/* Match "Ideas worth" to the warm ivory shown in the approved screenshot;
+   keep "sharing." antique gold through the existing em styling. */
+.press .press-heading h2{color:#F3EDE3 !important}
+.press .press-heading h2 em{color:#D6B46A !important}
