@@ -40,7 +40,7 @@ export default function Home() {
       <header className="site-header">
         <a className="wordmark" href="#top" aria-label="Arinze Mba home">Arinze Mba</a>
         <nav aria-label="Main navigation">{navigation.map(([label, href]) => <a key={label} href={href}>{label}</a>)}</nav>
-        <a className="header-cta" href="#clarity">Start a conversation <span>↗</span></a>
+        <a className="header-cta" href="#clarity">Start a conversation</a>
       </header>
 
       <section className="hero" id="top">
@@ -50,13 +50,13 @@ export default function Home() {
           <h1>Building with<br /><em>curiosity.</em><br />Thinking beyond<br /><em>today.</em></h1>
           <p className="hero-copy">Technology entrepreneur and enterprise security architect exploring secure technology, post-quantum readiness and the ideas shaping our future.</p>
           <div className="hero-actions">
-            <a className="button button-primary" href="#ventures">Explore projects <span>↘</span></a>
-            <a className="text-link" href="#profile">The vision <span>↓</span></a>
+            <a className="button button-primary" href="#ventures">Explore projects</a>
+            <a className="text-link" href="#profile">The vision</a>
           </div>
-          <div className="hero-social"><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="mailto:arinze@enetinnovative.com">EMAIL ↗</a></div>
+          
         </div>
         <aside className="profile-card">
-          <div className="portrait-placeholder"><span>AM</span><small>PORTRAIT</small></div>
+          <img className="portrait-image" src="/arinze-mba-portrait.jpg" alt="Portrait of Arinze Mba" />
           <div className="profile-card-bottom"><span>FOUNDER, ENET TECHNOLOGIES</span><span>AFRICA · GLOBAL OUTLOOK</span></div>
         </aside>
       </section>
@@ -95,14 +95,14 @@ export default function Home() {
       <section className="beyond section" id="beyond">
         <div className="section-kicker">05 / THE JOURNEY BEYOND TITLES</div>
         <div className="beyond-grid">
-          <article className="journey-panel"><p className="eyebrow">SPIRITUALITY · REFLECTION · BECOMING</p><h2>The inner journey<br />is part of <em>the work.</em></h2><p>My story also includes spirituality, self-discovery, reflection and the ongoing process of becoming. I want this space to hold honest questions, lessons and personal reflections — shared as my own journey, not as a prescription for anyone else.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Conversation%20about%20the%20inner%20journey">Continue the conversation ↗</a></article>
-          <article className="alchemy-panel"><p className="eyebrow">ALCHEMY · FIRST PRINCIPLES · SCIENCE</p><h2>Curiosity is a bridge<br />between <em>worlds.</em></h2><p>I am fascinated by alchemy as a historical and philosophical pursuit of transformation, and by the human impulse to observe, question and experiment. I explore its relationship to the evolution of scientific thought without confusing historical alchemy with modern scientific method.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Alchemy%20and%20science">Explore this interest ↗</a></article>
+          <article className="journey-panel"><p className="eyebrow">SPIRITUALITY · REFLECTION · BECOMING</p><h2>The inner journey<br />is part of <em>the work.</em></h2><p>My story also includes spirituality, self-discovery, reflection and the ongoing process of becoming. I want this space to hold honest questions, lessons and personal reflections — shared as my own journey, not as a prescription for anyone else.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Conversation%20about%20the%20inner%20journey">Continue the conversation</a></article>
+          <article className="alchemy-panel"><p className="eyebrow">ALCHEMY · FIRST PRINCIPLES · SCIENCE</p><h2>Curiosity is a bridge<br />between <em>worlds.</em></h2><p>I am fascinated by alchemy as a historical and philosophical pursuit of transformation, and by the human impulse to observe, question and experiment. I explore its relationship to the evolution of scientific thought without confusing historical alchemy with modern scientific method.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Alchemy%20and%20science">Explore this interest</a></article>
         </div>
       </section>
 
       <section className="impact section" id="impact">
         <div className="section-kicker">06 / THE BIGGER PURPOSE</div>
-        <div><p className="eyebrow">FOR THE NEXT GENERATION</p><h2>Make room for the<br /><em>next curious mind.</em></h2><p>I want more young people — especially across Africa — to see science and technology as fields they can question, shape and lead. Through mentorship, speaking, learning communities and practical projects, my goal is to encourage the next generation of builders and thoughtful problem-solvers.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Youth%20and%20technology%20engagement">Invite me to engage ↗</a></div>
+        <div><p className="eyebrow">FOR THE NEXT GENERATION</p><h2>Make room for the<br /><em>next curious mind.</em></h2><p>I want more young people — especially across Africa — to see science and technology as fields they can question, shape and lead. Through mentorship, speaking, learning communities and practical projects, my goal is to encourage the next generation of builders and thoughtful problem-solvers.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Youth%20and%20technology%20engagement">Invite me to engage</a></div>
       </section>
 
       <section className="press section" id="press">
@@ -110,21 +110,21 @@ export default function Home() {
         <div className="press-inner">
           <h2>Ideas worth<br /><em>sharing.</em></h2>
           <p>Available for selected speaking engagements, interviews, institutional conversations and knowledge-sharing sessions on cybersecurity, post-quantum readiness, emerging technology and the future of African innovation.</p>
-          <a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Speaking%20or%20Media%20Enquiry">Speaking & media enquiries ↗</a>
+          <a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Speaking%20or%20Media%20Enquiry">Speaking & media enquiries</a>
         </div>
       </section>
 
       <section className="clarity section" id="clarity">
         <div className="section-kicker">07 / CLARITY CONSULTING</div>
-        <div className="clarity-inner"><p className="eyebrow">PAUSE · THINK · FIND YOUR NEXT STEP</p><h2>Bring the question.<br /><em>Leave with direction.</em></h2><p>A focused one-to-one conversation for people working through career choices, technology ambitions, ideas, leadership questions or a season of transition. The aim is to help you organise your thinking, examine possibilities and identify practical next steps.</p><p className="clarity-note">These sessions are reflective and practical. They are not therapy or clinical care, and do not replace professional legal, medical or financial advice.</p><a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Clarity%20Consulting%20Session">Enquire about a session <span>↗</span></a><small className="booking-note">Booking arrangements and session details will be confirmed by email.</small></div>
+        <div className="clarity-inner"><p className="eyebrow">PAUSE · THINK · FIND YOUR NEXT STEP</p><h2>Bring the question.<br /><em>Leave with direction.</em></h2><p>A focused one-to-one conversation for people working through career choices, technology ambitions, ideas, leadership questions or a season of transition. The aim is to help you organise your thinking, examine possibilities and identify practical next steps.</p><p className="clarity-note">These sessions are reflective and practical. They are not therapy or clinical care, and do not replace professional legal, medical or financial advice.</p><a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Clarity%20Consulting%20Session">Enquire about a session</a><small className="booking-note">Booking arrangements and session details will be confirmed by email.</small></div>
       </section>
 
       <section className="contact section" id="contact">
         <div className="section-kicker">09 / CONTACT</div>
-        <div className="contact-inner"><h2>Let&apos;s start<br /><em>a conversation.</em></h2><a className="contact-email" href="mailto:arinze@enetinnovative.com">arinze@enetinnovative.com ↗</a></div>
+        <div className="contact-inner"><h2>Let&apos;s start<br /><em>a conversation.</em></h2><a className="contact-email" href="mailto:arinze@enetinnovative.com">arinze@enetinnovative.com</a></div>
       </section>
 
-      <footer className="site-footer"><a className="wordmark" href="#top">AM<span>.</span></a><p>© {new Date().getFullYear()} Arinze Mba · A work in progress, by design.</p><div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="mailto:arinze@enetinnovative.com">EMAIL ↗</a></div></footer>
+      <footer className="site-footer"><a className="wordmark" href="#top">AM<span>.</span></a><p>© {new Date().getFullYear()} Arinze Mba · A work in progress, by design.</p><div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB</a><a href="mailto:arinze@enetinnovative.com">EMAIL</a></div></footer>
     </main>
   );
 }
