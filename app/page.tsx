@@ -142,7 +142,7 @@ export default function Home() {
           <div className="recognition-grid recognition-gallery">
             <article className="recognition-card recognition-award-card">
               <div className="recognition-award-image-wrap">
-                <img src="/awards/rise-nigeria-distinguished-speaker-award.webp" alt="Distinguished Speaker/Panelist award presented to Arinze Mba at the RISE Nigeria Event, Abuja, December 2026" />
+                <img src="/rise-nigeria-distinguished-speaker-award.png" alt="Distinguished Speaker/Panelist award presented to Arinze Mba at the RISE Nigeria Event, Abuja, December 2026" />
               </div>
               <div className="recognition-award-caption">
                 <span className="recognition-type">DISTINGUISHED SPEAKER / PANELIST</span>
