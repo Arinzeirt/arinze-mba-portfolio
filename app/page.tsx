@@ -101,7 +101,10 @@ export default function Home() {
 
       <section className="impact section" id="impact">
         <div className="section-kicker">06 / THE BIGGER PURPOSE</div>
-        <div><p className="eyebrow">FOR THE NEXT GENERATION</p><h2>Make room for the<br /><em>next curious mind.</em></h2><p>I want more young people — especially across Africa — to see science and technology as fields they can question, shape and lead. Through mentorship, speaking, learning communities and practical projects, my goal is to encourage the next generation of builders and thoughtful problem-solvers.</p><div className="hero-actions"><a className="button button-primary" href="https://calendly.com/nally-arinze/30min" target="_blank" rel="noreferrer">Book a free clarity session</a><a className="text-link" href="https://chat.whatsapp.com/FAme6bGgZpMGzemoXeHwjw?s=cl&amp;p=i&amp;iam=2" target="_blank" rel="noreferrer">Join my training &amp; mentorship community</a></div></div>
+        <div className="impact-content">
+          <div className="impact-image-wrap"><img className="impact-image" src="/next-generation-builders.jpg" alt="Young African innovators collaborating around a laptop" /></div>
+          <div className="impact-copy"><p className="eyebrow">FOR THE NEXT GENERATION</p><h2>Making room for the<br /><em>next curious mind.</em></h2><p>I want more young people — especially across Africa — to see science and technology as fields they can question, shape and lead. Through mentorship, speaking, learning communities and practical projects, my goal is to encourage the next generation of builders and thoughtful problem-solvers.</p><div className="hero-actions"><a className="button button-primary" href="https://calendly.com/nally-arinze/30min" target="_blank" rel="noreferrer">Book a free clarity session</a><a className="text-link" href="https://chat.whatsapp.com/FAme6bGgZpMGzemoXeHwjw?s=cl&amp;p=i&amp;iam=2" target="_blank" rel="noreferrer">Join my training &amp; mentorship community</a></div></div>
+        </div>
       </section>
 
       <section className="press section" id="press">
