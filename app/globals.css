@@ -310,3 +310,13 @@ a{color:inherit;text-decoration:none}
 .recognition-reserved-card{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px}
 .recognition-reserved-card p{font-family:var(--serif);font-size:20px;color:rgba(243,237,227,.38);margin:0}
 @media(max-width:760px){.recognition-grid.recognition-gallery{grid-template-columns:1fr}.recognition-gallery .recognition-card{min-height:0}.recognition-award-image-wrap{height:220px;max-height:220px}.recognition-reserved-card{min-height:120px!important}}
+
+
+/* Award gallery: enlarge the centre award to use the full card as its display frame. */
+.recognition-grid.recognition-gallery{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.recognition-gallery .recognition-card{min-height:390px;height:390px;padding:14px;box-sizing:border-box}
+.recognition-gallery .recognition-award-card{padding:10px;display:flex;align-items:stretch;justify-content:stretch}
+.recognition-award-image-wrap{width:100%;height:100%;max-height:none;min-height:0;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:0;background:transparent}
+.recognition-award-image-wrap img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.recognition-gallery .recognition-reserved-card{display:flex;align-items:center;justify-content:center}
+@media(max-width:760px){.recognition-grid.recognition-gallery{grid-template-columns:1fr}.recognition-gallery .recognition-card{height:300px;min-height:300px}.recognition-gallery .recognition-reserved-card{height:120px;min-height:120px}}
