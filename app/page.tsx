@@ -78,7 +78,7 @@ export default function Home() {
 
       <section className="focus section" id="focus">
         <div className="section-heading"><div><div className="section-kicker">02 / PROFESSIONAL FOCUS</div><h2>Where I spend<br /><em>my attention.</em></h2></div><p>My work sits across architecture, security, emerging technology and the decisions that turn ideas into resilient systems.</p></div>
-        <div className="focus-list">{focusAreas.map(([number, title, detail]) => <article className="focus-item" key={number}><span>{number}</span><h3>{title}</h3><p>{detail}</p><b>↗</b></article>)}</div>
+        <div className="focus-list">{focusAreas.map(([number, title, detail]) => <article className="focus-item" key={number}><span>{number}</span><h3>{title}</h3><p>{detail}</p></article>)}</div>
       </section>
 
       <section className="ventures section" id="ventures">
