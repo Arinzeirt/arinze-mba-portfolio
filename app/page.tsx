@@ -28,10 +28,9 @@ const ventures = [
 ];
 
 const hotTakes = [
-  ["01 / SECURITY", "You cannot migrate what you cannot see.", "Cryptographic transformation starts with visibility, not procurement."],
-  ["02 / TECHNOLOGY", "Innovation without responsibility creates tomorrow's risk.", "The systems we build should be useful, secure and accountable."],
-  ["03 / LEARNING", "Curiosity is a technical advantage.", "The best builders keep asking questions beyond the boundaries of their discipline."],
-  ["04 / PERSONAL", "Clarity is not always found by moving faster.", "Sometimes progress begins by stepping back, reflecting and choosing deliberately."]
+  ["01 / SYSTEM DESIGN", "Good system design is not merely about making things work. It is about making them work together, predictably, securely and sustainably.", "A reminder that resilient systems are designed around relationships, constraints and long-term outcomes."],
+  ["02 / NATURE & TECHNOLOGY", "Nature has spent billions of years perfecting systems. Perhaps technology's greatest lesson is not to compete with nature, but to learn from how it works.", "An approach rooted in observing natural principles and applying their lessons thoughtfully to technological design."],
+  ["03 / HUMAN PURPOSE", "Technology should expand the possibilities of human potential, not diminish the value of human purpose.", "Progress matters most when it strengthens what people can imagine, create and contribute."]
 ];
 
 export default function Home() {
