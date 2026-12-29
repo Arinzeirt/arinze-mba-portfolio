@@ -22,7 +22,7 @@ const focusAreas = [
 
 const ventures = [
   ["ENTERPRISE PLATFORM", "Enterprise Quantum Migration Platform", "A governance-first approach to understanding cryptographic exposure and coordinating post-quantum readiness."],
-  ["SECURITY ENGINEERING", "PQC Migration Engine", "A technical initiative exploring cryptographic discovery and structured migration planning."],
+  ["PODCAST", "Becoming Podcast", "An open-mic conversation podcast dedicated to encouraging builders and future thinkers."],
   ["COMPANY", "Enet Technologies", "The technology company I founded to build practical cybersecurity capabilities and secure digital solutions."],
   ["COMMUNITY", "Quantum Ready Africa", "An initiative to expand awareness, dialogue and practical readiness for the quantum era across Africa."]
 ];
