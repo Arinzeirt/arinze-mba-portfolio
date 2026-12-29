@@ -294,3 +294,19 @@ a{color:inherit;text-decoration:none}
    keep "sharing." antique gold through the existing em styling. */
 .press .press-heading h2{color:#F3EDE3 !important}
 .press .press-heading h2 em{color:#D6B46A !important}
+
+
+/* Awards: keep the centre trophy compact and proportionate to a card. */
+.recognition-inner{width:100%;max-width:none}
+.recognition-grid.recognition-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch;width:100%}
+.recognition-gallery .recognition-card{box-sizing:border-box;min-width:0;min-height:330px;height:100%;padding:22px;border:1px solid rgba(196,154,72,.24);background:linear-gradient(145deg,rgba(196,154,72,.055),rgba(255,255,255,.012))}
+.recognition-award-card{display:flex;flex-direction:column;justify-content:flex-start}
+.recognition-award-image-wrap{width:100%;height:190px;max-height:190px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:8px;background:rgba(0,0,0,.12)}
+.recognition-award-image-wrap img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+.recognition-award-caption{padding-top:17px}
+.recognition-award-caption h3{font-family:var(--serif);font-size:21px;font-weight:400;color:var(--paper);margin:10px 0 7px}
+.recognition-award-caption p{font-size:12px;line-height:1.65;color:var(--muted);margin:0}
+.recognition-type{font-size:9px;letter-spacing:1.3px;color:var(--gold-light);font-weight:700}
+.recognition-reserved-card{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:14px}
+.recognition-reserved-card p{font-family:var(--serif);font-size:20px;color:rgba(243,237,227,.38);margin:0}
+@media(max-width:760px){.recognition-grid.recognition-gallery{grid-template-columns:1fr}.recognition-gallery .recognition-card{min-height:0}.recognition-award-image-wrap{height:220px;max-height:220px}.recognition-reserved-card{min-height:120px!important}}
