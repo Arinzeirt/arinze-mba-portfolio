@@ -206,8 +206,9 @@ a{color:inherit;text-decoration:none}
 
 
 /* Bigger-purpose section: people and purpose share equal visual weight. */
-.impact{display:grid;grid-template-columns:.25fr 1fr;gap:48px;align-items:start}
-.impact-content{display:grid;grid-template-columns:minmax(260px,.9fr) minmax(0,1.1fr);gap:42px;align-items:center}
+.impact{display:block}
+.impact>.section-kicker{margin-bottom:34px}
+.impact-content{display:grid;grid-template-columns:minmax(300px,.95fr) minmax(0,1.05fr);gap:48px;align-items:center}
 .impact-image-wrap{min-width:0;overflow:hidden;border:1px solid rgba(129,91,49,.2);background:#21180f}
 .impact-image{display:block;width:100%;height:460px;object-fit:cover;object-position:center center}
 .impact-copy{min-width:0}
@@ -215,4 +216,4 @@ a{color:inherit;text-decoration:none}
 .impact-copy .hero-actions{align-items:flex-start;flex-wrap:wrap;gap:14px}
 .impact-copy .text-link{color:#513c26;border-color:#a58b6b;line-height:1.6;max-width:270px}
 @media(max-width:900px){.impact-content{grid-template-columns:1fr 1fr;gap:25px}.impact-image{height:390px}}
-@media(max-width:620px){.impact{grid-template-columns:1fr;gap:25px}.impact-content{grid-template-columns:1fr;gap:28px}.impact-image{height:320px}.impact-copy .hero-actions{flex-direction:column;align-items:flex-start}}
+@media(max-width:620px){.impact-content{grid-template-columns:1fr;gap:28px}.impact-image{height:320px}.impact-copy .hero-actions{flex-direction:column;align-items:flex-start}}
