@@ -2,7 +2,7 @@ const navigation = [
   ["About", "#profile"],
   ["Expertise", "#focus"],
   ["Projects", "#ventures"],
-  ["Press", "#ideas"],
+  ["Press", "#press"],
   ["Contact", "#contact"]
 ];
 
@@ -105,9 +105,23 @@ export default function Home() {
         <div><p className="eyebrow">FOR THE NEXT GENERATION</p><h2>Make room for the<br /><em>next curious mind.</em></h2><p>I want more young people — especially across Africa — to see science and technology as fields they can question, shape and lead. Through mentorship, speaking, learning communities and practical projects, my goal is to encourage the next generation of builders and thoughtful problem-solvers.</p><a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Youth%20and%20technology%20engagement">Invite me to engage ↗</a></div>
       </section>
 
+      <section className="press section" id="press">
+        <div className="section-kicker">08 / SPEAKING & PUBLIC ENGAGEMENT</div>
+        <div className="press-inner">
+          <h2>Ideas worth<br /><em>sharing.</em></h2>
+          <p>Available for selected speaking engagements, interviews, institutional conversations and knowledge-sharing sessions on cybersecurity, post-quantum readiness, emerging technology and the future of African innovation.</p>
+          <a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Speaking%20or%20Media%20Enquiry">Speaking & media enquiries ↗</a>
+        </div>
+      </section>
+
       <section className="clarity section" id="clarity">
         <div className="section-kicker">07 / CLARITY CONSULTING</div>
         <div className="clarity-inner"><p className="eyebrow">PAUSE · THINK · FIND YOUR NEXT STEP</p><h2>Bring the question.<br /><em>Leave with direction.</em></h2><p>A focused one-to-one conversation for people working through career choices, technology ambitions, ideas, leadership questions or a season of transition. The aim is to help you organise your thinking, examine possibilities and identify practical next steps.</p><p className="clarity-note">These sessions are reflective and practical. They are not therapy or clinical care, and do not replace professional legal, medical or financial advice.</p><a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Clarity%20Consulting%20Session">Enquire about a session <span>↗</span></a><small className="booking-note">Booking arrangements and session details will be confirmed by email.</small></div>
+      </section>
+
+      <section className="contact section" id="contact">
+        <div className="section-kicker">09 / CONTACT</div>
+        <div className="contact-inner"><h2>Let's start<br /><em>a conversation.</em></h2><a className="contact-email" href="mailto:arinze@enetinnovative.com">arinze@enetinnovative.com ↗</a></div>
       </section>
 
       <footer className="site-footer"><a className="wordmark" href="#top">AM<span>.</span></a><p>© {new Date().getFullYear()} Arinze Mba · A work in progress, by design.</p><div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="mailto:arinze@enetinnovative.com">EMAIL ↗</a></div></footer>
