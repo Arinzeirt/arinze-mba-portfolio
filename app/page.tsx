@@ -157,8 +157,16 @@ export default function Home() {
       </section>
 
       <section className="contact section" id="contact">
-        <div className="section-kicker">09 / CONTACT</div>
-        <div className="contact-inner"><h2>Let&apos;s start<br /><em>a conversation.</em></h2><a className="contact-email" href="mailto:arinze@enetinnovative.com">arinze@enetinnovative.com</a></div>
+        <div className="contact-inner">
+          <div className="section-kicker">09 / STAY CONNECTED</div>
+          <p className="contact-overline">IDEAS · INSIGHT · WHAT COMES NEXT</p>
+          <h2>Good conversations<br />can <em>change what comes next.</em></h2>
+          <p className="contact-intro">For thoughtful conversations, collaborations and occasional notes on technology, security, innovation and the ideas shaping our future.</p>
+          <div className="contact-actions">
+            <a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Join%20Arinze%27s%20newsletter&body=Please%20add%20my%20email%20address%20to%20your%20newsletter.">Join my newsletter</a>
+            <a className="contact-email" href="mailto:arinze@enetinnovative.com">arinze@enetinnovative.com</a>
+          </div>
+        </div>
       </section>
 
       <footer className="site-footer"><a className="wordmark" href="#top">AM<span>.</span></a><p>© {new Date().getFullYear()} Arinze Mba · A work in progress, by design.</p><div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB</a><a href="mailto:arinze@enetinnovative.com">EMAIL</a></div></footer>
