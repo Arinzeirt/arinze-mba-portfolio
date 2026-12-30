@@ -153,7 +153,6 @@ export default function Home() {
               <p>Additional recognition</p>
             </article>
           </div>
-        </div>
           <div className="recognition-newsletter">
             <p>Stay updated with what&apos;s coming next. <span>Join my newsletter.</span></p>
             <a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Join%20my%20newsletter&body=Please%20add%20me%20to%20your%20newsletter%20updates.">JOIN THE NEWSLETTER <span aria-hidden="true">↗</span></a>
