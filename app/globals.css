@@ -384,3 +384,11 @@ a{color:inherit;text-decoration:none}
 .contact-actions .button{padding:17px 25px;text-transform:uppercase;letter-spacing:1.4px;font-size:9px}
 .contact-actions .contact-email{margin:0;font-size:12px;padding-bottom:8px}
 @media(max-width:620px){.contact{min-height:520px;padding:85px 7vw}.contact-inner h2{font-size:clamp(39px,10vw,54px);letter-spacing:-1.4px}.contact-intro{font-size:13px}.contact-actions{flex-direction:column;gap:20px}}
+
+
+/* Compact newsletter invitation: part of the awards section, immediately before the footer. */
+.recognition-newsletter{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin:34px auto 0;padding-top:24px;border-top:1px solid rgba(196,154,72,.2);text-align:center}
+.recognition-newsletter p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.recognition-newsletter p span{color:var(--ivory)}
+.recognition-newsletter .text-link{font-size:9px;letter-spacing:1.5px;color:var(--gold-light);white-space:nowrap}
+@media(max-width:620px){.recognition-newsletter{gap:12px;margin-top:24px;padding-top:20px}.recognition-newsletter p{font-size:12px}}
