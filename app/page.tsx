@@ -159,9 +159,15 @@ export default function Home() {
                 <p>RISE Nigeria Event · Office of the National Security Adviser (ONSA) · Abuja, December 2026</p>
               </div>
             </article>
-            <article className="recognition-card recognition-reserved-card">
-              <span className="recognition-type">03 / AWARD</span>
-              <p>Additional recognition</p>
+            <article className="recognition-card recognition-award-card recognition-secondary-award">
+              <div className="recognition-award-image-wrap">
+                <img src="/i4-technical-leadership-award.jpg" alt="i4 Integrated Services Ltd award for excellence in technical leadership, capability development and operational resilience, presented to Arinze Mba in Abuja, Nigeria, December 2024" />
+              </div>
+              <div className="recognition-award-caption">
+                <span className="recognition-type">03 / PROFESSIONAL RECOGNITION</span>
+                <h3>Technical Leadership &amp; Operational Resilience</h3>
+                <p>i4 Integrated Services Ltd · Abuja, Nigeria · December 2024</p>
+              </div>
             </article>
           </div>
           <div className="recognition-newsletter">
