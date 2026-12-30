@@ -156,6 +156,18 @@ export default function Home() {
         </div>
       </section>
 
+      <section className="contact section" id="contact">
+        <div className="contact-inner">
+          <div className="section-kicker">09 / STAY CONNECTED</div>
+          <p className="contact-overline">THE NEXT IDEA. THE NEXT SHIFT. THE NEXT POSSIBILITY.</p>
+          <h2>Stay curious.<br /><em>Stay ahead of what&apos;s next.</em></h2>
+          <p className="contact-intro">Get occasional notes on technology, security, innovation and the ideas shaping what comes next.</p>
+          <div className="contact-actions">
+            <a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Join%20my%20newsletter&body=Please%20add%20me%20to%20your%20newsletter%20updates.">Join my newsletter</a>
+          </div>
+        </div>
+      </section>
+
       <footer className="site-footer"><a className="wordmark" href="#top">AM<span>.</span></a><p>© {new Date().getFullYear()} Arinze Mba · A work in progress, by design.</p><div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB</a><a href="mailto:arinze@enetinnovative.com">EMAIL</a></div></footer>
     </main>
   );
