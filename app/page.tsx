@@ -154,16 +154,9 @@ export default function Home() {
             </article>
           </div>
         </div>
-      </section>
-
-      <section className="contact section" id="contact">
-        <div className="contact-inner">
-          <div className="section-kicker">09 / STAY CONNECTED</div>
-          <p className="contact-overline">THE NEXT IDEA. THE NEXT SHIFT. THE NEXT POSSIBILITY.</p>
-          <h2>Stay curious.<br /><em>Stay ahead of what&apos;s next.</em></h2>
-          <p className="contact-intro">Get occasional notes on technology, security, innovation and the ideas shaping what comes next.</p>
-          <div className="contact-actions">
-            <a className="button button-primary" href="mailto:arinze@enetinnovative.com?subject=Join%20my%20newsletter&body=Please%20add%20me%20to%20your%20newsletter%20updates.">Join my newsletter</a>
+          <div className="recognition-newsletter">
+            <p>Stay updated with what&apos;s coming next. <span>Join my newsletter.</span></p>
+            <a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Join%20my%20newsletter&body=Please%20add%20me%20to%20your%20newsletter%20updates.">JOIN THE NEWSLETTER <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </section>
