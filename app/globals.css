@@ -388,7 +388,7 @@ a{color:inherit;text-decoration:none}
 
 /* Compact newsletter invitation: part of the awards section, immediately before the footer. */
 .recognition-newsletter{display:flex;align-items:center;justify-content:center;gap:22px;flex-wrap:wrap;margin:34px auto 0;padding-top:24px;border-top:1px solid rgba(196,154,72,.2);text-align:center}
-.recognition-newsletter p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.recognition-newsletter p{margin:0;color:var(--muted);font-size:16px;line-height:1.6}
 .recognition-newsletter p span{color:var(--ivory)}
-.recognition-newsletter .text-link{font-size:9px;letter-spacing:1.5px;color:var(--gold-light);white-space:nowrap}
-@media(max-width:620px){.recognition-newsletter{gap:12px;margin-top:24px;padding-top:20px}.recognition-newsletter p{font-size:12px}}
+.recognition-newsletter .text-link{font-size:10px;letter-spacing:1.5px;color:var(--gold-light);white-space:nowrap}
+@media(max-width:620px){.recognition-newsletter{gap:12px;margin-top:24px;padding-top:20px}.recognition-newsletter p{font-size:14px}}
