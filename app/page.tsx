@@ -149,9 +149,14 @@ export default function Home() {
                 <p>Catholic Youth Organization of Nigeria · 27 November 2022</p>
               </div>
             </article>
-            <article className="recognition-card recognition-award-card">
+            <article className="recognition-card recognition-award-card recognition-secondary-award">
               <div className="recognition-award-image-wrap">
                 <img src="/rise-nigeria-distinguished-speaker-award.png" alt="RISE Nigeria Distinguished Speaker/Panelist award presented to Arinze Mba by the Office of the National Security Adviser, Abuja, December 2026" />
+              </div>
+              <div className="recognition-award-caption">
+                <span className="recognition-type">02 / DISTINGUISHED RECOGNITION</span>
+                <h3>Distinguished Speaker / Panellist</h3>
+                <p>RISE Nigeria Event · Office of the National Security Adviser (ONSA) · Abuja, December 2026</p>
               </div>
             </article>
             <article className="recognition-card recognition-reserved-card">
