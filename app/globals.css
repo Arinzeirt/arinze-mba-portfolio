@@ -475,3 +475,39 @@ a{color:inherit;text-decoration:none}
   .site-footer p { order: 3; width: 100%; margin: 0; font-size: 9px; }
   .site-footer>div { flex-wrap: wrap; gap: 14px; font-size: 8px; }
 }
+
+
+/* Keep the hero identity card visible on small screens */
+@media (max-width: 620px) {
+  .hero {
+    min-height: 0;
+    padding-bottom: 58px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .hero .profile-card {
+    display: block;
+    visibility: visible;
+    opacity: 1;
+    width: min(100%, 390px);
+    max-width: 390px;
+    justify-self: center;
+    align-self: start;
+    margin: 12px auto 0;
+    transform: none;
+  }
+  .hero .profile-card .portrait-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    object-position: center top;
+  }
+  .hero .profile-card-bottom {
+    display: flex;
+    padding: 16px 14px 18px;
+    gap: 8px;
+    text-align: center;
+    align-items: center;
+  }
+}
