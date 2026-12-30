@@ -340,3 +340,15 @@ a{color:inherit;text-decoration:none}
   .recognition-gallery .recognition-card{height:300px;min-height:300px}
   .recognition-gallery .recognition-award-card{height:460px;min-height:460px}
 }
+
+
+/* Keep all three award cards equal in size and aligned as one gallery. */
+.recognition-grid.recognition-gallery{align-items:stretch}
+.recognition-gallery .recognition-card,
+.recognition-gallery .recognition-award-card{height:560px;min-height:560px}
+.recognition-gallery .recognition-reserved-card{display:flex;align-items:center;justify-content:center}
+@media(max-width:760px){
+  .recognition-grid.recognition-gallery{grid-template-columns:1fr}
+  .recognition-gallery .recognition-card,
+  .recognition-gallery .recognition-award-card{height:460px;min-height:460px}
+}
