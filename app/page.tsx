@@ -161,7 +161,7 @@ export default function Home() {
             </article>
             <article className="recognition-card recognition-award-card recognition-secondary-award">
               <div className="recognition-award-image-wrap">
-                <img src="/i4-technical-leadership-award.jpg" alt="i4 Integrated Services Ltd award for excellence in technical leadership, capability development and operational resilience, presented to Arinze Mba in Abuja, Nigeria, December 2024" />
+                <img src="/i4-technical-leadership-award.png" alt="i4 Integrated Services Ltd award for excellence in technical leadership, capability development and operational resilience, presented to Arinze Mba in Abuja, Nigeria, December 2024" />
               </div>
               <div className="recognition-award-caption">
                 <span className="recognition-type">03 / PROFESSIONAL RECOGNITION</span>
