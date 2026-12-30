@@ -139,9 +139,15 @@ export default function Home() {
         <div className="recognition-inner">
           <div className="recognition-heading"><h2>Awards and recognitions</h2></div>
           <div className="recognition-grid recognition-gallery">
-            <article className="recognition-card recognition-reserved-card">
-              <span className="recognition-type">01 / AWARD</span>
-              <p>Additional recognition</p>
+            <article className="recognition-card recognition-award-card recognition-secondary-award">
+              <div className="recognition-award-image-wrap">
+                <img src="/cyon-award-2022.png" alt="Catholic Youth Organization of Nigeria Award of Excellence on Leadership and Youth Development, presented to Arinze Mbah on 27 November 2022" />
+              </div>
+              <div className="recognition-award-caption">
+                <span className="recognition-type">01 / AWARD OF EXCELLENCE</span>
+                <h3>Leadership &amp; Youth Development</h3>
+                <p>Catholic Youth Organization of Nigeria · 27 November 2022</p>
+              </div>
             </article>
             <article className="recognition-card recognition-award-card">
               <div className="recognition-award-image-wrap">
