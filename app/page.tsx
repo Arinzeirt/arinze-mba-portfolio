@@ -82,7 +82,7 @@ export default function Home() {
       </section>
 
       <section className="ventures section" id="ventures">
-        <div className="section-heading"><div><div className="section-kicker">03 / WHAT I&apos;M BUILDING</div><h2>Ideas taking<br /><em>practical form.</em></h2></div><p>A selection of ventures and initiatives connected to secure technology, enterprise readiness and knowledge-sharing.</p></div>
+        <div className="section-heading"><div><div className="section-kicker">03 / WHAT I&apos;M BUILDING</div><h2>Ideas taking<br /><em>practical form.</em></h2></div></div>
         <div className="venture-grid">{ventures.map(([tag, title, detail], i) => <article className="venture-card" key={title}><div className="venture-meta"><span>{tag}</span><span>0{i+1}</span></div><h3>{title}</h3><p>{detail}</p></article>)}</div>
       </section>
 
