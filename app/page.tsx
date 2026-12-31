@@ -149,28 +149,25 @@ export default function Home() {
       <section className="press section" id="press">
         <div className="section-kicker">07 / SPEAKING AND PUBLIC ENGAGEMENT</div>
         <div className="press-inner">
-          <div className="press-heading"><h2>Ideas worth <em>sharing.</em></h2></div>
+          <div className="press-heading"><h2>Engagements worth <em>sharing.</em></h2></div>
           <div className="engagement-list">
             <article className="engagement-card">
-              <div className="engagement-meta"><span>01 / NATIONAL ENGAGEMENT</span><span>INVITED SPEAKER</span></div>
+              <div className="engagement-meta"><span>01 / NATIONAL SECURITY</span><span>INVITED SPEAKER</span></div>
               <h3>National Security Engagement</h3>
-              <p>Contributed to a national-level discussion on the security implications of emerging quantum capabilities.</p>
-              <p className="engagement-organiser">VENUE · National Cybersecurity Coordination Centre (NCCC), Abuja, Nigeria</p>
-              <div className="engagement-topic"><span>TOPIC</span><strong>Harvest Now, Decrypt Later</strong></div>
+              <p>Addressed the security implications of emerging quantum capabilities, including the risk of “Harvest Now, Decrypt Later”.</p>
+              <p className="engagement-organiser">ORGANISED BY · National Cybersecurity Coordination Centre (NCCC), Abuja, Nigeria</p>
             </article>
             <article className="engagement-card">
               <div className="engagement-meta"><span>02 / SUMMER OF PQC 2026</span><span>INVITED SPEAKER</span></div>
               <h3>Summer of PQC</h3>
-              <p>Shared enterprise perspectives on preparing organisations for the post-quantum transition.</p>
+              <p>Presented enterprise perspectives on post-quantum readiness, with a focus on architecture and governance.</p>
               <p className="engagement-organiser">ORGANISED BY · British Computer Society (BCS)</p>
-              <div className="engagement-topic"><span>TOPIC</span><strong>Enterprise Architecture and Governance</strong></div>
             </article>
             <article className="engagement-card">
               <div className="engagement-meta"><span>03 / RESEARCH AND INNOVATION</span><span>JURY MEMBER</span></div>
               <h3>Quantum Reach Post-Quantum Research Symposium 2026</h3>
-              <p>Served on the jury reviewing research contributions in post-quantum cryptography and secure systems.</p>
+              <p>Reviewed research contributions in post-quantum cryptography and secure systems as a symposium jury member.</p>
               <p className="engagement-organiser">ORGANISED BY · Zutenium Quantum Consortium</p>
-              <div className="engagement-topic"><span>ROLE</span><strong>Research Symposium Jury Member</strong></div>
             </article>
           </div>
         </div>
