@@ -657,3 +657,63 @@ a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+
+
+/* Award captions sit centred beneath their own award image. */
+.recognition-gallery .recognition-award-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  overflow: hidden;
+}
+.recognition-gallery .recognition-award-card .recognition-award-image-wrap {
+  flex: 1 1 auto;
+  width: 100%;
+  height: auto;
+  min-height: 0;
+  max-height: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.recognition-gallery .recognition-award-card .recognition-award-image-wrap img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+.recognition-gallery .recognition-award-caption {
+  flex: 0 0 auto;
+  width: 100%;
+  padding: 14px 10px 12px;
+  text-align: center;
+  align-self: stretch;
+}
+.recognition-gallery .recognition-award-caption .recognition-type,
+.recognition-gallery .recognition-award-caption h3,
+.recognition-gallery .recognition-award-caption p {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+.recognition-gallery .recognition-award-caption h3 {
+  margin: 9px auto 7px;
+}
+.recognition-gallery .recognition-award-caption p {
+  margin: 0 auto;
+}
+@media (max-width: 760px) {
+  .recognition-gallery .recognition-award-card {
+    height: auto;
+    min-height: 0;
+  }
+  .recognition-gallery .recognition-award-card .recognition-award-image-wrap {
+    flex: 0 0 auto;
+    height: 230px;
+  }
+  .recognition-gallery .recognition-award-caption {
+    padding: 14px 8px 8px;
+  }
+}
