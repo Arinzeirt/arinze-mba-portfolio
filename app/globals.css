@@ -783,3 +783,13 @@ a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; }
   .engagement-card h3 { margin:20px 0 10px; font-size:23px; }
   .engagement-card .engagement-organiser { margin-top:8px; }
 }
+
+
+/* Closing thought: a reflective pause before the final invitation. */
+.recognition-newsletter{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:54px 24px 48px;margin-top:32px;border-top:1px solid var(--line)}
+.future-quote{max-width:850px}
+.future-quote blockquote{margin:0;font-family:var(--serif);font-size:clamp(25px,3.1vw,39px);line-height:1.25;color:var(--ivory);letter-spacing:-.35px}
+.future-quote cite{display:block;margin-top:13px;font-size:10px;font-style:normal;letter-spacing:1.5px;text-transform:uppercase;color:var(--gold-light)}
+.recognition-newsletter .newsletter-invitation{max-width:650px;margin:12px auto 2px;color:var(--muted);font-size:13px;line-height:1.85}
+.recognition-newsletter .text-link{margin-top:4px}
+@media(max-width:620px){.recognition-newsletter{padding:40px 10px 34px;gap:12px}.future-quote blockquote{font-size:27px}.recognition-newsletter .newsletter-invitation{font-size:12px}}
