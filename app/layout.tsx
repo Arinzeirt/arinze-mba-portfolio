@@ -6,25 +6,25 @@ const siteUrl = "https://arinzemba.cyou";
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Arinze Mba | Technology, Security & Innovation",
+    default: "Arinze Mba — Technology, Security & Innovation",
     template: "%s | Arinze Mba"
   },
   description:
-    "The official website of Arinze Mba — enterprise security architect, technology entrepreneur, and advocate for secure digital transformation.",
+    "Arinze Mba is a technology entrepreneur and enterprise security architect working across cybersecurity, secure systems and post-quantum readiness.",
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "Arinze Mba | Technology, Security & Innovation",
+    title: "Arinze Mba — Technology, Security & Innovation",
     description:
-      "Professional profile, projects, research, speaking and initiatives of Arinze Mba.",
+      "Explore Arinze Mba’s work in enterprise security, emerging technology, innovation and developing the next generation.",
     siteName: "Arinze Mba"
   },
   twitter: {
     card: "summary_large_image",
-    title: "Arinze Mba | Technology, Security & Innovation",
+    title: "Arinze Mba — Technology, Security & Innovation",
     description:
-      "Professional profile, projects, research, speaking and initiatives of Arinze Mba."
+      "Technology entrepreneur and enterprise security architect working across cybersecurity, secure systems and post-quantum readiness."
   },
   robots: { index: true, follow: true }
 };
