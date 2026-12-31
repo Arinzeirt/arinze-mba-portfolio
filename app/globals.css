@@ -760,3 +760,26 @@ a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; }
     line-height: 1.55;
   }
 }
+
+
+/* Speaking and public engagement: concise, balanced three-card layout. */
+.press-heading { display:block; margin-bottom:30px; }
+.engagement-list { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
+.engagement-card,
+.engagement-card-featured,
+.engagement-card-offset,
+.engagement-card-third { grid-column:auto; min-height:250px; height:100%; margin:0; padding:24px 22px; display:flex; flex-direction:column; }
+.engagement-card h3 { margin:25px 0 12px; font-size:clamp(20px,1.75vw,25px); line-height:1.2; }
+.engagement-card p { margin:0 0 16px; }
+.engagement-card .engagement-organiser { margin-top:auto; padding-top:17px; border-top:1px solid rgba(196,154,72,.18); font-size:11px; line-height:1.65; letter-spacing:.015em; }
+@media (max-width: 900px) {
+  .engagement-list { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .engagement-card { min-height:270px; }
+  .engagement-card:last-child { grid-column:1 / -1; }
+}
+@media (max-width: 620px) {
+  .engagement-list { grid-template-columns:1fr; }
+  .engagement-card,.engagement-card:last-child { grid-column:auto; min-height:0; height:auto; padding:22px 19px; }
+  .engagement-card h3 { margin:20px 0 10px; font-size:23px; }
+  .engagement-card .engagement-organiser { margin-top:8px; }
+}
