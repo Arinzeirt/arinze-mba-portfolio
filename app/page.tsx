@@ -203,8 +203,12 @@ export default function Home() {
             </article>
           </div>
           <div className="recognition-newsletter">
-            <p>Stay informed about new ideas, projects and what comes next.</p>
-            <a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Newsletter%20updates">Join the newsletter</a>
+            <div className="future-quote">
+              <blockquote>“The future has arrived — it’s just not evenly distributed yet.”</blockquote>
+              <cite>— William Gibson</cite>
+            </div>
+            <p className="newsletter-invitation">I’m interested in helping change that — through secure systems, practical innovation and wider access to technology. If these ideas matter to you, stay in the conversation.</p>
+            <a className="text-link" href="mailto:arinze@enetinnovative.com?subject=Keep%20me%20informed">Stay in touch</a>
           </div>
         </div>
       </section>
