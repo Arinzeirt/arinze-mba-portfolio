@@ -216,7 +216,7 @@ export default function Home() {
       <footer className="site-footer">
         <a className="wordmark" href="#top">AM<span>.</span></a>
         <p>© {new Date().getFullYear()} Arinze Mba</p>
-        <div><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LINKEDIN</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB</a><a href="mailto:arinze@enetinnovative.com">EMAIL</a></div>
+        <div><a href="https://www.linkedin.com/in/arinzeirt/" target="_blank" rel="noreferrer">LINKEDIN</a><a href="https://github.com/Arinzeirt" target="_blank" rel="noreferrer">GITHUB</a><a href="mailto:arinze@enetinnovative.com">EMAIL</a></div>
       </footer>
     </main>
   );
