@@ -511,3 +511,149 @@ a{color:inherit;text-decoration:none}
     align-items: center;
   }
 }
+
+
+/* Final editorial polish: consistent rhythm, restrained decoration and responsive flow. */
+:root {
+  --black: #090807;
+  --panel: #15110d;
+  --brown: #20170f;
+  --gold: #c49a48;
+  --gold-light: #d6b46a;
+  --ivory: #f4eee4;
+  --muted: #b9aa98;
+  --line: rgba(214,180,106,.16);
+}
+::selection { background: rgba(196,154,72,.32); color: var(--ivory); }
+a:focus-visible { outline: 2px solid var(--gold-light); outline-offset: 4px; }
+.site-header { position: absolute; }
+.site-header .wordmark { font-family: var(--serif); font-size: 19px; letter-spacing: .1px; }
+.site-header nav { gap: clamp(13px,1.8vw,26px); }
+.site-header nav a { transition: color .2s ease; }
+.hero { min-height: 680px; padding-top: 142px; padding-bottom: 82px; }
+.hero h1 { max-width: 650px; }
+.hero-copy { max-width: 540px; }
+.profile-card { box-shadow: 0 24px 70px rgba(0,0,0,.22); }
+.snapshot { padding-top: 25px; padding-bottom: 29px; }
+.section { padding-top: clamp(76px,8vw,112px); padding-bottom: clamp(76px,8vw,112px); }
+.profile { background: #14100d; }
+.profile-aside .section-kicker { margin-bottom: 4px; }
+.profile-columns { gap: clamp(22px,3vw,42px); }
+.profile-columns p, .section-heading > p, .focus-item p,
+.venture-card p, .journey-panel p:not(.eyebrow),
+.alchemy-panel p:not(.eyebrow), .impact > div:last-child > p:not(.eyebrow),
+.engagement-card p { line-height: 1.75; }
+.focus-item { grid-template-columns: 38px minmax(190px,.9fr) minmax(0,1.1fr); }
+.focus-item h3 { line-height: 1.4; }
+.venture-card { min-height: 215px; padding: 25px; }
+.venture-card h3 { margin-top: 30px; }
+.take { grid-template-columns: 150px minmax(0,1fr); }
+.take h3 { max-width: 900px; line-height: 1.4; }
+.beyond-grid { margin-top: 34px; }
+.journey-panel, .alchemy-panel { padding: clamp(24px,3vw,38px); }
+.impact { background: #e8ddcc; }
+.impact > div:last-child { max-width: 900px; }
+.impact > div:last-child > p:not(.eyebrow) { max-width: 680px; }
+.press { background: #15110d; }
+.press-heading { margin-bottom: 30px; }
+.engagement-list { gap: 14px; }
+.engagement-card { background: linear-gradient(145deg,rgba(196,154,72,.045),rgba(255,255,255,.012)); box-shadow: none; }
+.engagement-card h3 { line-height: 1.2; }
+.recognition { background: #090807; }
+.recognition-gallery .recognition-card { background: #100d0a; border-color: rgba(196,154,72,.2); }
+.recognition-award-image-wrap { background: transparent; }
+.recognition-award-caption h3 { line-height: 1.25; }
+.recognition-newsletter { margin-top: 30px; }
+.site-footer { min-height: 90px; }
+
+@media (max-width: 900px) {
+  .site-header { padding-left: 5vw; padding-right: 5vw; }
+  .site-header nav { gap: 12px; }
+  .hero { min-height: 0; padding-top: 132px; padding-bottom: 76px; }
+  .focus-item { grid-template-columns: 30px minmax(170px,.9fr) minmax(0,1.1fr); }
+  .engagement-list { grid-template-columns: 1fr 1fr; }
+  .engagement-card { min-height: 320px; }
+  .engagement-card:last-child { grid-column: 1 / -1; min-height: 260px; }
+}
+@media (max-width: 620px) {
+  html { scroll-padding-top: 76px; }
+  .site-header {
+    position: absolute;
+    height: auto;
+    min-height: 66px;
+    padding: 12px 6vw;
+    grid-template-columns: auto minmax(0,1fr);
+    gap: 12px;
+  }
+  .site-header .wordmark { font-size: 18px; }
+  .site-header nav {
+    justify-content: flex-end;
+    gap: 14px;
+    max-width: 100%;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+  .site-header nav a { font-size: 8px; letter-spacing: .8px; }
+  .hero { padding: 116px 7vw 58px; min-height: 0; gap: 28px; }
+  .hero-name { font-size: 8px; letter-spacing: 1.5px; margin-bottom: 22px; }
+  .hero h1 { font-size: clamp(43px,11.5vw,56px); line-height: 1.05; letter-spacing: -1.8px; }
+  .hero-copy { font-size: 13px; line-height: 1.75; }
+  .hero-actions { flex-direction: row; flex-wrap: wrap; gap: 12px; }
+  .hero-actions .button { padding: 14px 16px; }
+  .hero .profile-card { width: min(100%,300px); max-width: 300px; margin: 8px auto 0; justify-self: center; }
+  .hero .portrait-image { height: auto; aspect-ratio: 4 / 4.2; object-fit: cover; }
+  .profile-card-bottom { padding: 14px 12px 15px; }
+  .profile-card-bottom strong { font-size: 18px; }
+  .snapshot { padding: 23px 7vw 26px; }
+  .snapshot-heading { flex-direction: row; align-items: center; margin-bottom: 18px; }
+  .fact-grid { gap: 18px 12px; }
+  .fact { padding: 5px 8px 5px 12px; }
+  .fact strong { font-size: 13px; line-height: 1.35; }
+  .section { padding: 66px 7vw; }
+  .profile { gap: 22px; }
+  .profile-about-image { width: min(100%,270px); height: 350px; object-fit: contain; object-position: left bottom; margin: 12px 0 0; }
+  .statement { font-size: clamp(30px,8.2vw,40px); margin-bottom: 24px; }
+  .profile-columns { gap: 14px; }
+  .profile-columns p { font-size: 13px; }
+  .section-heading { margin-bottom: 28px; }
+  .section-heading h2, .impact h2 { font-size: clamp(37px,9.5vw,48px); letter-spacing: -1.5px; }
+  .focus-item { grid-template-columns: 25px minmax(0,1fr); gap: 9px 12px; padding: 19px 0; }
+  .focus-item h3 { font-size: 14px; }
+  .focus-item p { grid-column: 2; font-size: 12px; margin-top: -2px; }
+  .venture-grid, .beyond-grid { grid-template-columns: 1fr; gap: 12px; }
+  .venture-card { min-height: 0; padding: 22px; }
+  .venture-card h3 { font-size: 24px; margin-top: 27px; }
+  .take { grid-template-columns: 1fr; gap: 8px; padding: 20px 0; }
+  .take > span { padding-top: 0; }
+  .take h3 { font-size: 20px; line-height: 1.42; }
+  .journey-panel, .alchemy-panel { padding: 23px; }
+  .impact { gap: 24px; }
+  .impact > div:last-child > p:not(.eyebrow) { font-size: 13px; }
+  .impact .hero-actions { flex-direction: column; align-items: flex-start; }
+  .press { gap: 22px; }
+  .press-heading { margin-bottom: 24px; }
+  .press-heading h2 { font-size: 42px; }
+  .engagement-list { grid-template-columns: 1fr; gap: 12px; }
+  .engagement-card, .engagement-card:last-child { grid-column: auto; min-height: 0; padding: 21px 19px; }
+  .engagement-card h3 { font-size: 23px; margin: 20px 0 10px; }
+  .engagement-card p { font-size: 12px; margin-bottom: 18px; }
+  .engagement-topic { margin-top: 0; }
+  .recognition { padding-top: 64px; padding-bottom: 42px; }
+  .recognition-heading { margin-bottom: 22px; }
+  .recognition-heading h2 { font-size: 30px; }
+  .recognition-grid.recognition-gallery { grid-template-columns: 1fr; gap: 12px; }
+  .recognition-gallery .recognition-card,
+  .recognition-gallery .recognition-award-card { height: auto; min-height: 0; padding: 13px; }
+  .recognition-gallery .recognition-award-card { order: initial; }
+  .recognition-award-image-wrap { height: 230px; max-height: 230px; }
+  .recognition-award-caption { padding: 14px 3px 4px; }
+  .recognition-award-caption h3 { font-size: 20px; }
+  .recognition-award-caption p { font-size: 11px; }
+  .recognition-newsletter { margin-top: 22px; padding-top: 18px; gap: 11px; }
+  .recognition-newsletter p { font-size: 13px; }
+  .site-footer { padding: 22px 7vw; gap: 14px; }
+  .site-footer p { font-size: 9px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
